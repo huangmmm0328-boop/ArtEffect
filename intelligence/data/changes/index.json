@@ -58,6 +58,10 @@
     "changes/2026-11-28/gravity-douyin-bestselling.json",
     "changes/2026-11-28/gravity-douyin-hot.json",
     "changes/2026-11-28/gravity-wechat-bestselling.json",
-    "changes/2026-11-28/gravity-wechat-mostplayed.json"
+    "changes/2026-11-28/gravity-wechat-mostplayed.json",
+    "changes/2026-11-29/gravity-douyin-bestselling.json",
+    "changes/2026-11-29/gravity-douyin-hot.json",
+    "changes/2026-11-29/gravity-wechat-bestselling.json",
+    "changes/2026-11-29/gravity-wechat-mostplayed.json"
   ]
 }
