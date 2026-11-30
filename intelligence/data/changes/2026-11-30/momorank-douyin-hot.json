@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "momorank",
+  "boardId": "douyin-hot",
+  "currentDate": "2026-11-30",
+  "previousDate": "2026-11-27",
+  "comparable": false,
+  "reason": "缺测日、公开范围不完整或范围变化；不判定新进与涨跌。",
+  "currentObservation": "2026-11-30T03:40:02.548Z",
+  "previousObservation": "2026-11-27T03:35:01.765Z",
+  "rows": [
+    {
+      "gameId": "momorank:471",
+      "name": "羊了个羊：星球",
+      "rank": 1,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:472",
+      "name": "抓大鹅",
+      "rank": 2,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:64349",
+      "name": "休闲大闯关",
+      "rank": 3,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 4,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:37157",
+      "name": "挑战赛合辑",
+      "rank": 5,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:13239",
+      "name": "甄嬛传：归来",
+      "rank": 6,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:470",
+      "name": "赵云与阿斗",
+      "rank": 7,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:62923",
+      "name": "开心咕卡",
+      "rank": 8,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:484",
+      "name": "肥鹅美食街",
+      "rank": 9,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:473",
+      "name": "躺平发育",
+      "rank": 10,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    }
+  ]
+}

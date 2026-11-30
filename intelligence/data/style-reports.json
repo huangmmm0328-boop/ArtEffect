@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:25:52.619Z",
+  "generatedAt": "2026-11-30T03:40:18.697Z",
   "defaultMonth": "2026-11",
   "monthlySourceStates": [
     {
-      "platform": "wechat",
+      "platform": "douyin",
       "status": "ok",
-      "lastAttemptAt": "2026-11-29T03:25:51.245Z",
+      "lastAttemptAt": "2026-11-30T03:40:17.289Z",
       "sourceMonth": "2026-10"
     },
     {
-      "platform": "douyin",
+      "platform": "wechat",
       "status": "ok",
-      "lastAttemptAt": "2026-11-29T03:25:51.277Z",
+      "lastAttemptAt": "2026-11-30T03:40:17.266Z",
       "sourceMonth": "2026-10"
     }
   ],
@@ -24,18 +24,18 @@
         "start": "2026-12",
         "end": "2027-02"
       },
-      "generatedAt": "2026-11-29T03:25:52.619Z",
+      "generatedAt": "2026-11-30T03:40:18.697Z",
       "basis": "month_to_date_observations",
       "isCurrentMonth": true,
-      "observedDays": 12,
+      "observedDays": 13,
       "firstDate": "2026-11-18",
-      "lastDate": "2026-11-29",
-      "latestCapture": "2026-11-29T03:25:48.145Z",
+      "lastDate": "2026-11-30",
+      "latestCapture": "2026-11-30T03:40:04.201Z",
       "boardCount": 4,
       "sourceCount": 2,
-      "rankingTitleCount": 125,
+      "rankingTitleCount": 131,
       "sampleCount": 7,
-      "unclassifiedTitleCount": 118,
+      "unclassifiedTitleCount": 124,
       "excludedPromotional": 2,
       "groups": [
         {
@@ -221,42 +221,42 @@
           "boardId": "douyin-bestselling",
           "url": "https://rank.gravity-engine.com/douyin/day/",
           "limit": 20,
-          "observedAt": "2026-11-29T03:25:48.145Z"
+          "observedAt": "2026-11-30T03:40:03.165Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "douyin-hot",
           "url": "https://rank.gravity-engine.com/douyin/day/",
           "limit": 20,
-          "observedAt": "2026-11-29T03:25:48.145Z"
+          "observedAt": "2026-11-30T03:40:03.165Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "wechat-bestselling",
           "url": "https://rank.gravity-engine.com/wechat/day/",
           "limit": 20,
-          "observedAt": "2026-11-29T03:25:47.917Z"
+          "observedAt": "2026-11-30T03:40:03.161Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "wechat-mostplayed",
           "url": "https://rank.gravity-engine.com/wechat/day/",
           "limit": 20,
-          "observedAt": "2026-11-29T03:25:47.917Z"
+          "observedAt": "2026-11-30T03:40:03.161Z"
         },
         {
           "sourceId": "momorank",
           "boardId": "douyin-hot",
           "url": "https://www.momorank.com/douyin/rankings/popular",
           "limit": 10,
-          "observedAt": "2026-11-27T03:35:01.765Z"
+          "observedAt": "2026-11-30T03:40:02.548Z"
         },
         {
           "sourceId": "momorank",
           "boardId": "douyin-bestselling",
           "url": "https://www.momorank.com/douyin/rankings/bestseller",
           "limit": 10,
-          "observedAt": "2026-11-27T03:35:01.541Z"
+          "observedAt": "2026-11-30T03:40:04.201Z"
         }
       ],
       "method": {
@@ -274,13 +274,13 @@
         "start": "2026-11",
         "end": "2027-01"
       },
-      "generatedAt": "2026-11-29T03:25:52.619Z",
+      "generatedAt": "2026-11-30T03:40:18.697Z",
       "basis": "published_monthly_ranking",
       "isCurrentMonth": false,
       "observedDays": null,
       "firstDate": null,
       "lastDate": null,
-      "latestCapture": "2026-11-29T03:25:52.576Z",
+      "latestCapture": "2026-11-30T03:40:18.666Z",
       "boardCount": 4,
       "sourceCount": 1,
       "rankingTitleCount": 62,
@@ -441,28 +441,28 @@
           "boardId": "douyin-bestselling",
           "url": "https://rank.gravity-engine.com/douyin/month/",
           "limit": 20,
-          "observedAt": "2026-11-29T03:25:52.576Z"
+          "observedAt": "2026-11-30T03:40:18.603Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "douyin-hot",
           "url": "https://rank.gravity-engine.com/douyin/month/",
           "limit": 20,
-          "observedAt": "2026-11-29T03:25:52.576Z"
+          "observedAt": "2026-11-30T03:40:18.603Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "wechat-bestselling",
           "url": "https://rank.gravity-engine.com/wechat/month/",
           "limit": 20,
-          "observedAt": "2026-11-29T03:25:52.354Z"
+          "observedAt": "2026-11-30T03:40:18.666Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "wechat-mostplayed",
           "url": "https://rank.gravity-engine.com/wechat/month/",
           "limit": 20,
-          "observedAt": "2026-11-29T03:25:52.354Z"
+          "observedAt": "2026-11-30T03:40:18.666Z"
         }
       ],
       "method": {

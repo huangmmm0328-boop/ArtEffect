@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "momorank",
+  "boardId": "douyin-bestselling",
+  "currentDate": "2026-11-30",
+  "previousDate": "2026-11-27",
+  "comparable": false,
+  "reason": "缺测日、公开范围不完整或范围变化；不判定新进与涨跌。",
+  "currentObservation": "2026-11-30T03:40:04.201Z",
+  "previousObservation": "2026-11-27T03:35:01.541Z",
+  "rows": [
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 1,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:535",
+      "name": "三国：冰河时代",
+      "rank": 2,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:577",
+      "name": "镇邪人",
+      "rank": 3,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:553",
+      "name": "造化仙府",
+      "rank": 4,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:484",
+      "name": "肥鹅美食街",
+      "rank": 5,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:491",
+      "name": "向僵尸开炮",
+      "rank": 6,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:521",
+      "name": "跃动小子",
+      "rank": 7,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:496",
+      "name": "灵画师",
+      "rank": 8,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:1787",
+      "name": "梦回甄嬛传",
+      "rank": 9,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:505",
+      "name": "向往的生活",
+      "rank": 10,
+      "delta": null,
+      "isNew": null,
+      "consecutiveObservedDays": 1
+    }
+  ]
+}
