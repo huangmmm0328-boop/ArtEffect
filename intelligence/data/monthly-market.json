@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:40:18.666Z",
+  "updatedAt": "2026-12-01T04:34:18.048Z",
   "states": [
     {
       "platform": "douyin",
       "status": "ok",
-      "lastAttemptAt": "2026-11-30T03:40:17.289Z",
-      "sourceMonth": "2026-10"
+      "lastAttemptAt": "2026-12-01T04:34:16.494Z",
+      "sourceMonth": "2026-11"
     },
     {
       "platform": "wechat",
       "status": "ok",
-      "lastAttemptAt": "2026-11-30T03:40:17.266Z",
-      "sourceMonth": "2026-10"
+      "lastAttemptAt": "2026-12-01T04:34:16.463Z",
+      "sourceMonth": "2026-11"
     }
   ],
   "snapshots": [
@@ -573,6 +573,566 @@
           "name": "天天象棋",
           "rank": 20,
           "publisher": "深圳市腾讯天游科技有限公司"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "kind": "public_monthly_ranking",
+      "period": "month",
+      "status": "ok",
+      "sourceId": "gravity",
+      "boardId": "douyin-bestselling",
+      "platform": "douyin",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/month/",
+      "sourceMonth": "2026-11",
+      "sourceDate": "2026-11-01",
+      "observedAt": "2026-12-01T04:34:17.971Z",
+      "coverage": {
+        "limit": 20,
+        "complete": true,
+        "description": "来源公开月榜Top20；不代表完整市场"
+      },
+      "rows": [
+        {
+          "gameId": "gravity:34822487",
+          "name": "疯狂水世界",
+          "rank": 1,
+          "publisher": "益世界网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34963117",
+          "name": "镇邪人",
+          "rank": 2,
+          "publisher": "安徽雷虎网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34812405",
+          "name": "灵画师",
+          "rank": 3,
+          "publisher": "广州光游网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34822808",
+          "name": "造化仙府",
+          "rank": 4,
+          "publisher": "上海沛炫网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34812507",
+          "name": "向僵尸开炮",
+          "rank": 5,
+          "publisher": "海南盛昌网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34922325",
+          "name": "肥鹅美食街",
+          "rank": 6,
+          "publisher": "北京豪腾创想科技有限公司"
+        },
+        {
+          "gameId": "gravity:34817758",
+          "name": "梦幻消除战",
+          "rank": 7,
+          "publisher": "广州喜势网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34812543",
+          "name": "三国：冰河时代",
+          "rank": 8,
+          "publisher": "欢游互动（北京）科技有限公司"
+        },
+        {
+          "gameId": "gravity:34819237",
+          "name": "向往的生活",
+          "rank": 9,
+          "publisher": "深圳市必凡娱乐科技有限公司"
+        },
+        {
+          "gameId": "gravity:34912410",
+          "name": "时尚百货城",
+          "rank": 10,
+          "publisher": "深圳市爱的番茄科技有限公司"
+        },
+        {
+          "gameId": "gravity:34812506",
+          "name": "浪漫餐厅",
+          "rank": 11,
+          "publisher": "北京柠檬曲奇科技有限公司"
+        },
+        {
+          "gameId": "gravity:34818110",
+          "name": "狱国争霸",
+          "rank": 12,
+          "publisher": "北京智诚互娱科技有限公司"
+        },
+        {
+          "gameId": "gravity:34812521",
+          "name": "跃动小子",
+          "rank": 13,
+          "publisher": "柏项网络科技（上海）有限公司"
+        },
+        {
+          "gameId": "gravity:34815494",
+          "name": "超能下蛋鸭",
+          "rank": 14,
+          "publisher": "世熠网络科技（上海）有限公司"
+        },
+        {
+          "gameId": "gravity:34964499",
+          "name": "梦回甄嬛传",
+          "rank": 15,
+          "publisher": "广州擎迅网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34819038",
+          "name": "我的花园世界",
+          "rank": 16,
+          "publisher": "海南途趣科技有限公司"
+        },
+        {
+          "gameId": "gravity:34812525",
+          "name": "次神光之觉醒",
+          "rank": 17,
+          "publisher": "北京雪境科技有限公司"
+        },
+        {
+          "gameId": "gravity:34816775",
+          "name": "烈焰觉醒",
+          "rank": 18,
+          "publisher": "杭州悦妙网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34902328",
+          "name": "空格之境",
+          "rank": 19,
+          "publisher": "江西启游互动科技有限公司"
+        },
+        {
+          "gameId": "gravity:34816102",
+          "name": "指尖快消",
+          "rank": 20,
+          "publisher": "厦门营火科技有限公司"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "kind": "public_monthly_ranking",
+      "period": "month",
+      "status": "ok",
+      "sourceId": "gravity",
+      "boardId": "douyin-hot",
+      "platform": "douyin",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/month/",
+      "sourceMonth": "2026-11",
+      "sourceDate": "2026-11-01",
+      "observedAt": "2026-12-01T04:34:17.971Z",
+      "coverage": {
+        "limit": 20,
+        "complete": true,
+        "description": "来源公开月榜Top20；不代表完整市场"
+      },
+      "rows": [
+        {
+          "gameId": "gravity:34812511",
+          "name": "羊了个羊：星球",
+          "rank": 1,
+          "publisher": "北京简游科技有限公司天津分公司"
+        },
+        {
+          "gameId": "gravity:34812404",
+          "name": "抓大鹅",
+          "rank": 2,
+          "publisher": "青岛蓝飞互娱科技股份有限公司"
+        },
+        {
+          "gameId": "gravity:34967089",
+          "name": "休闲大闯关",
+          "rank": 3,
+          "publisher": "重庆斐爵科技有限公司"
+        },
+        {
+          "gameId": "gravity:34822487",
+          "name": "疯狂水世界",
+          "rank": 4,
+          "publisher": "益世界网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34963677",
+          "name": "停不下来",
+          "rank": 5,
+          "publisher": "重庆苍玄科技有限公司"
+        },
+        {
+          "gameId": "gravity:34952894",
+          "name": "赵云与阿斗",
+          "rank": 6,
+          "publisher": "北京蜜獾兄弟科技有限公司"
+        },
+        {
+          "gameId": "gravity:34922325",
+          "name": "肥鹅美食街",
+          "rank": 7,
+          "publisher": "北京豪腾创想科技有限公司"
+        },
+        {
+          "gameId": "gravity:34822805",
+          "name": "多乐升级",
+          "rank": 8,
+          "publisher": "北京蓝色创想网络科技有限责任公司"
+        },
+        {
+          "gameId": "gravity:34816102",
+          "name": "指尖快消",
+          "rank": 9,
+          "publisher": "厦门营火科技有限公司"
+        },
+        {
+          "gameId": "gravity:34817758",
+          "name": "梦幻消除战",
+          "rank": 10,
+          "publisher": "广州喜势网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34812506",
+          "name": "浪漫餐厅",
+          "rank": 11,
+          "publisher": "北京柠檬曲奇科技有限公司"
+        },
+        {
+          "gameId": "gravity:34812517",
+          "name": "躺平发育",
+          "rank": 12,
+          "publisher": "北京蜜獾工坊科技有限公司"
+        },
+        {
+          "gameId": "gravity:34966444",
+          "name": "开店赚赚赚",
+          "rank": 13,
+          "publisher": "个人开发者"
+        },
+        {
+          "gameId": "gravity:34966760",
+          "name": "再坚持亿点",
+          "rank": 14,
+          "publisher": "上海阳笙信息技术服务有限公司"
+        },
+        {
+          "gameId": "gravity:34966443",
+          "name": "玩梗我最牛",
+          "rank": 15,
+          "publisher": "深圳市奇兔软件技术有限公司"
+        },
+        {
+          "gameId": "gravity:34966761",
+          "name": "沉浸式解压清洁",
+          "rank": 16,
+          "publisher": "厦门有橘子网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34963659",
+          "name": "一点都不简单",
+          "rank": 17,
+          "publisher": "个人开发者"
+        },
+        {
+          "gameId": "gravity:34966955",
+          "name": "益智冒险挑战",
+          "rank": 18,
+          "publisher": "深圳布丁鱼网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34967090",
+          "name": "不要跌落",
+          "rank": 19,
+          "publisher": "广州指游君科技有限公司"
+        },
+        {
+          "gameId": "gravity:34966303",
+          "name": "挑战赛合辑",
+          "rank": 20,
+          "publisher": "成都畅游宇宙科技有限公司"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "kind": "public_monthly_ranking",
+      "period": "month",
+      "status": "ok",
+      "sourceId": "gravity",
+      "boardId": "wechat-bestselling",
+      "platform": "wechat",
+      "sourceUrl": "https://rank.gravity-engine.com/wechat/month/",
+      "sourceMonth": "2026-11",
+      "sourceDate": "2026-11-01",
+      "observedAt": "2026-12-01T04:34:18.048Z",
+      "coverage": {
+        "limit": 20,
+        "complete": true,
+        "description": "来源公开月榜Top20；不代表完整市场"
+      },
+      "rows": [
+        {
+          "gameId": "gravity:34592330",
+          "name": "向僵尸开炮",
+          "rank": 1,
+          "publisher": "海南盛昌网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34692328",
+          "name": "三国：冰河时代",
+          "rank": 2,
+          "publisher": "欢游互动（北京）科技有限公司"
+        },
+        {
+          "gameId": "gravity:34963367",
+          "name": "向末日开炮",
+          "rank": 3,
+          "publisher": "海南易多量科技有限公司"
+        },
+        {
+          "gameId": "gravity:34966958",
+          "name": "我叫MT：崛起",
+          "rank": 4,
+          "publisher": "海南祺曜互动娱乐有限公司"
+        },
+        {
+          "gameId": "gravity:34632349",
+          "name": "无尽冬日",
+          "rank": 5,
+          "publisher": "点点互动（北京）科技有限公司"
+        },
+        {
+          "gameId": "gravity:34592329",
+          "name": "浪漫餐厅",
+          "rank": 6,
+          "publisher": "北京柠檬微趣科技股份有限公司"
+        },
+        {
+          "gameId": "gravity:34842350",
+          "name": "疯狂水世界",
+          "rank": 7,
+          "publisher": "益世界网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34820282",
+          "name": "向往的生活",
+          "rank": 8,
+          "publisher": "深圳市必凡娱乐科技有限公司"
+        },
+        {
+          "gameId": "gravity:34817273",
+          "name": "梦幻消除战",
+          "rank": 9,
+          "publisher": "广州喜势网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34742338",
+          "name": "灵画师",
+          "rank": 10,
+          "publisher": "广州光游网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34819273",
+          "name": "我的花园世界",
+          "rank": 11,
+          "publisher": "厦门麟贝互娱科技有限公司"
+        },
+        {
+          "gameId": "gravity:34802431",
+          "name": "造化仙府",
+          "rank": 12,
+          "publisher": "上海沛炫网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34818118",
+          "name": "奔奔王国",
+          "rank": 13,
+          "publisher": "福州点点松云网络有限公司"
+        },
+        {
+          "gameId": "gravity:34592381",
+          "name": "跃动小子",
+          "rank": 14,
+          "publisher": "波克科技集团有限公司"
+        },
+        {
+          "gameId": "gravity:34592326",
+          "name": "腾讯欢乐斗地主",
+          "rank": 15,
+          "publisher": "深圳市腾讯计算机系统有限公司"
+        },
+        {
+          "gameId": "gravity:34592377",
+          "name": "青云诀之伏魔",
+          "rank": 16,
+          "publisher": "海南元游信息技术有限公司"
+        },
+        {
+          "gameId": "gravity:34963811",
+          "name": "永夜起源",
+          "rank": 17,
+          "publisher": "广州招崭信息科技有限公司"
+        },
+        {
+          "gameId": "gravity:34922952",
+          "name": "空格之境",
+          "rank": 18,
+          "publisher": "江西启游互动科技有限公司"
+        },
+        {
+          "gameId": "gravity:34965343",
+          "name": "精英军团",
+          "rank": 19,
+          "publisher": "杭州叙炽网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34602412",
+          "name": "原始征途",
+          "rank": 20,
+          "publisher": "巨人网络集团股份有限公司"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "kind": "public_monthly_ranking",
+      "period": "month",
+      "status": "ok",
+      "sourceId": "gravity",
+      "boardId": "wechat-mostplayed",
+      "platform": "wechat",
+      "sourceUrl": "https://rank.gravity-engine.com/wechat/month/",
+      "sourceMonth": "2026-11",
+      "sourceDate": "2026-11-01",
+      "observedAt": "2026-12-01T04:34:18.048Z",
+      "coverage": {
+        "limit": 20,
+        "complete": true,
+        "description": "来源公开月榜Top20；不代表完整市场"
+      },
+      "rows": [
+        {
+          "gameId": "gravity:34592327",
+          "name": "羊了个羊：星球",
+          "rank": 1,
+          "publisher": "北京简游科技有限公司"
+        },
+        {
+          "gameId": "gravity:34966159",
+          "name": "疯狂收杂物",
+          "rank": 2,
+          "publisher": "广州尊悦文化发展有限公司"
+        },
+        {
+          "gameId": "gravity:34965900",
+          "name": "不停找找找",
+          "rank": 3,
+          "publisher": "长沙指色网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34592325",
+          "name": "抓大鹅",
+          "rank": 4,
+          "publisher": "青岛蓝飞互娱科技股份有限公司"
+        },
+        {
+          "gameId": "gravity:34953115",
+          "name": "赵云与阿斗",
+          "rank": 5,
+          "publisher": "北京蜜獾工坊科技有限公司"
+        },
+        {
+          "gameId": "gravity:34722331",
+          "name": "打个螺丝",
+          "rank": 6,
+          "publisher": "广州尊悦文化发展有限公司"
+        },
+        {
+          "gameId": "gravity:34882438",
+          "name": "一箭又一箭",
+          "rank": 7,
+          "publisher": "海南掌趣网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34965364",
+          "name": "对子乐消消",
+          "rank": 8,
+          "publisher": "厦门市宙火科技有限公司"
+        },
+        {
+          "gameId": "gravity:34965272",
+          "name": "指尖快消",
+          "rank": 9,
+          "publisher": "厦门营火科技有限公司"
+        },
+        {
+          "gameId": "gravity:34963436",
+          "name": "解压闯一关",
+          "rank": 10,
+          "publisher": "广州探游网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34592350",
+          "name": "砖了个砖",
+          "rank": 11,
+          "publisher": "北京简游科技有限公司"
+        },
+        {
+          "gameId": "gravity:34964764",
+          "name": "上个了车",
+          "rank": 12,
+          "publisher": "广州指望科技有限公司"
+        },
+        {
+          "gameId": "gravity:34742328",
+          "name": "猪了个猪",
+          "rank": 13,
+          "publisher": "杭州同趣科技有限公司"
+        },
+        {
+          "gameId": "gravity:34966372",
+          "name": "整理师竞争",
+          "rank": 14,
+          "publisher": "武汉昀路安洋信息技术有限公司"
+        },
+        {
+          "gameId": "gravity:34963496",
+          "name": "解压打毛线",
+          "rank": 15,
+          "publisher": "广州池骋网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34965627",
+          "name": "益智闯一关",
+          "rank": 16,
+          "publisher": "广州尊悦文化发展有限公司"
+        },
+        {
+          "gameId": "gravity:34592483",
+          "name": "掼蛋",
+          "rank": 17,
+          "publisher": "杭州边锋网络技术有限公司"
+        },
+        {
+          "gameId": "gravity:34592343",
+          "name": "躺平发育",
+          "rank": 18,
+          "publisher": "北京蜜獾工坊娱乐文化有限公司"
+        },
+        {
+          "gameId": "gravity:34932345",
+          "name": "一找一个准",
+          "rank": 19,
+          "publisher": "长沙指米网络科技有限公司"
+        },
+        {
+          "gameId": "gravity:34963755",
+          "name": "看谁先上车",
+          "rank": 20,
+          "publisher": "长沙四五互娱网络科技有限公司"
         }
       ]
     }
