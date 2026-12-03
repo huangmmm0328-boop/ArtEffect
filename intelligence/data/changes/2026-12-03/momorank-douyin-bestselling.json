@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "momorank",
+  "boardId": "douyin-bestselling",
+  "currentDate": "2026-12-03",
+  "previousDate": "2026-12-02",
+  "comparable": true,
+  "reason": null,
+  "currentObservation": "2026-12-03T04:47:14.217Z",
+  "previousObservation": "2026-12-02T04:42:32.030Z",
+  "rows": [
+    {
+      "gameId": "momorank:496",
+      "name": "灵画师",
+      "rank": 1,
+      "delta": 4,
+      "isNew": false,
+      "consecutiveObservedDays": 4
+    },
+    {
+      "gameId": "momorank:535",
+      "name": "三国：冰河时代",
+      "rank": 2,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 4
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 3,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 4
+    },
+    {
+      "gameId": "momorank:528",
+      "name": "狱国争霸",
+      "rank": 4,
+      "delta": -3,
+      "isNew": false,
+      "consecutiveObservedDays": 2
+    },
+    {
+      "gameId": "momorank:484",
+      "name": "肥鹅美食街",
+      "rank": 5,
+      "delta": 1,
+      "isNew": false,
+      "consecutiveObservedDays": 4
+    },
+    {
+      "gameId": "momorank:13239",
+      "name": "甄嬛传：归来",
+      "rank": 6,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:577",
+      "name": "镇邪人",
+      "rank": 7,
+      "delta": 3,
+      "isNew": false,
+      "consecutiveObservedDays": 4
+    },
+    {
+      "gameId": "momorank:505",
+      "name": "向往的生活",
+      "rank": 8,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:474",
+      "name": "梦幻消除战",
+      "rank": 9,
+      "delta": -5,
+      "isNew": false,
+      "consecutiveObservedDays": 3
+    },
+    {
+      "gameId": "momorank:491",
+      "name": "向僵尸开炮",
+      "rank": 10,
+      "delta": -3,
+      "isNew": false,
+      "consecutiveObservedDays": 4
+    }
+  ]
+}

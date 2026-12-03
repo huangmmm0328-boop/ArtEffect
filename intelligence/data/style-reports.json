@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:42:37.945Z",
+  "generatedAt": "2026-12-03T04:47:57.770Z",
   "defaultMonth": "2026-12",
   "monthlySourceStates": [
     {
-      "platform": "wechat",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-02T04:42:36.299Z",
-      "sourceMonth": "2026-11"
+      "platform": "douyin",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-03T04:47:36.025Z",
+      "error": "HTTP 503"
     },
     {
-      "platform": "douyin",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-02T04:42:36.323Z",
-      "sourceMonth": "2026-11"
+      "platform": "wechat",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-03T04:47:36.005Z",
+      "error": "HTTP 503"
     }
   ],
   "reports": [
@@ -24,18 +24,18 @@
         "start": "2027-01",
         "end": "2027-03"
       },
-      "generatedAt": "2026-12-02T04:42:37.945Z",
+      "generatedAt": "2026-12-03T04:47:57.770Z",
       "basis": "month_to_date_observations",
       "isCurrentMonth": true,
-      "observedDays": 2,
+      "observedDays": 3,
       "firstDate": "2026-12-01",
-      "lastDate": "2026-12-02",
-      "latestCapture": "2026-12-02T04:42:32.649Z",
+      "lastDate": "2026-12-03",
+      "latestCapture": "2026-12-03T04:47:14.217Z",
       "boardCount": 4,
       "sourceCount": 2,
-      "rankingTitleCount": 62,
+      "rankingTitleCount": 65,
       "sampleCount": 5,
-      "unclassifiedTitleCount": 57,
+      "unclassifiedTitleCount": 60,
       "excludedPromotional": 2,
       "groups": [
         {
@@ -191,14 +191,14 @@
           "boardId": "douyin-hot",
           "url": "https://www.momorank.com/douyin/rankings/popular",
           "limit": 10,
-          "observedAt": "2026-12-02T04:42:32.649Z"
+          "observedAt": "2026-12-03T04:47:14.162Z"
         },
         {
           "sourceId": "momorank",
           "boardId": "douyin-bestselling",
           "url": "https://www.momorank.com/douyin/rankings/bestseller",
           "limit": 10,
-          "observedAt": "2026-12-02T04:42:32.030Z"
+          "observedAt": "2026-12-03T04:47:14.217Z"
         },
         {
           "sourceId": "gravity",
@@ -244,7 +244,7 @@
         "start": "2026-12",
         "end": "2027-02"
       },
-      "generatedAt": "2026-12-02T04:42:37.945Z",
+      "generatedAt": "2026-12-03T04:47:57.770Z",
       "basis": "published_monthly_ranking",
       "isCurrentMonth": false,
       "observedDays": null,
@@ -441,7 +441,7 @@
         "start": "2026-11",
         "end": "2027-01"
       },
-      "generatedAt": "2026-12-02T04:42:37.945Z",
+      "generatedAt": "2026-12-03T04:47:57.770Z",
       "basis": "published_monthly_ranking",
       "isCurrentMonth": false,
       "observedDays": null,

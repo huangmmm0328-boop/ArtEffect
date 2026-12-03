@@ -1,94 +1,72 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:42:36.115Z",
-  "date": "2026-12-02",
+  "generatedAt": "2026-12-03T04:47:35.936Z",
+  "date": "2026-12-03",
   "mode": "live_public_collection",
   "runner": {
     "kind": "github_actions",
-    "runId": "46811744933"
+    "runId": "47037760412"
   },
-  "snapshotCount": 86,
+  "snapshotCount": 88,
   "sources": [
     {
       "sourceId": "youchai",
       "status": "undated",
-      "lastAttemptAt": "2026-12-02T04:42:30.839Z",
-      "lastSuccessAt": "2026-12-02T04:42:33.518Z",
+      "lastAttemptAt": "2026-12-03T04:47:12.222Z",
+      "lastSuccessAt": "2026-12-03T04:47:14.625Z",
       "error": "已接入公开榜位；来源未披露统计日期，不纳入日趋势。",
       "boards": [
         {
           "boardId": "wechat-bestselling",
           "status": "ok",
           "sourceDate": null,
-          "rowCount": 31,
-          "observedAt": "2026-12-02T04:42:33.518Z",
+          "rowCount": 33,
+          "observedAt": "2026-12-03T04:47:14.625Z",
           "url": "https://quickminigame.com/rank/bestSelling"
         }
       ]
     },
     {
       "sourceId": "gravity",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-02T04:42:30.836Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-03T04:47:12.220Z",
       "lastSuccessAt": "2026-12-02T04:42:32.436Z",
-      "error": "已接入 4 类当前公开榜单；历史由本站逐日累计。",
+      "error": "https://rank.gravity-engine.com/douyin/day/：HTTP 503；https://rank.gravity-engine.com/wechat/day/：HTTP 503",
       "boards": [
         {
-          "boardId": "douyin-bestselling",
-          "status": "ok",
-          "sourceDate": "2026-12-02",
-          "rowCount": 20,
-          "observedAt": "2026-12-02T04:42:32.379Z",
-          "url": "https://rank.gravity-engine.com/douyin/day/"
+          "status": "failed",
+          "url": "https://rank.gravity-engine.com/douyin/day/",
+          "error": "HTTP 503"
         },
         {
-          "boardId": "douyin-hot",
-          "status": "ok",
-          "sourceDate": "2026-12-02",
-          "rowCount": 20,
-          "observedAt": "2026-12-02T04:42:32.379Z",
-          "url": "https://rank.gravity-engine.com/douyin/day/"
-        },
-        {
-          "boardId": "wechat-bestselling",
-          "status": "ok",
-          "sourceDate": "2026-12-02",
-          "rowCount": 20,
-          "observedAt": "2026-12-02T04:42:32.436Z",
-          "url": "https://rank.gravity-engine.com/wechat/day/"
-        },
-        {
-          "boardId": "wechat-mostplayed",
-          "status": "ok",
-          "sourceDate": "2026-12-02",
-          "rowCount": 20,
-          "observedAt": "2026-12-02T04:42:32.436Z",
-          "url": "https://rank.gravity-engine.com/wechat/day/"
+          "status": "failed",
+          "url": "https://rank.gravity-engine.com/wechat/day/",
+          "error": "HTTP 503"
         }
       ]
     },
     {
       "sourceId": "momorank",
       "status": "ok",
-      "lastAttemptAt": "2026-12-02T04:42:30.838Z",
-      "lastSuccessAt": "2026-12-02T04:42:32.649Z",
+      "lastAttemptAt": "2026-12-03T04:47:12.222Z",
+      "lastSuccessAt": "2026-12-03T04:47:14.217Z",
       "error": "已接入 2 类当前公开榜单；历史由本站逐日累计。",
       "boards": [
         {
-          "boardId": "douyin-bestselling",
-          "status": "ok",
-          "sourceDate": "2026-12-02",
-          "rowCount": 10,
-          "observedAt": "2026-12-02T04:42:32.030Z",
-          "url": "https://www.momorank.com/douyin/rankings/bestseller"
-        },
-        {
           "boardId": "douyin-hot",
           "status": "ok",
-          "sourceDate": "2026-12-02",
+          "sourceDate": "2026-12-03",
           "rowCount": 10,
-          "observedAt": "2026-12-02T04:42:32.649Z",
+          "observedAt": "2026-12-03T04:47:14.162Z",
           "url": "https://www.momorank.com/douyin/rankings/popular"
+        },
+        {
+          "boardId": "douyin-bestselling",
+          "status": "ok",
+          "sourceDate": "2026-12-03",
+          "rowCount": 10,
+          "observedAt": "2026-12-03T04:47:14.217Z",
+          "url": "https://www.momorank.com/douyin/rankings/bestseller"
         }
       ]
     },
@@ -119,8 +97,8 @@
     {
       "sourceId": "questmobile",
       "status": "ok",
-      "lastAttemptAt": "2026-12-02T04:42:33.519Z",
-      "lastSuccessAt": "2026-12-02T04:42:36.115Z",
+      "lastAttemptAt": "2026-12-03T04:47:33.891Z",
+      "lastSuccessAt": "2026-12-03T04:47:35.936Z",
       "error": "免费行业报告已核验；统计范围与周期见用户研究页。",
       "boards": []
     }

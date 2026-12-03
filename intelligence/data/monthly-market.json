@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T04:42:37.911Z",
+  "updatedAt": "2026-12-03T04:47:57.740Z",
   "states": [
     {
-      "platform": "wechat",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-02T04:42:36.299Z",
-      "sourceMonth": "2026-11"
+      "platform": "douyin",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-03T04:47:36.025Z",
+      "error": "HTTP 503"
     },
     {
-      "platform": "douyin",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-02T04:42:36.323Z",
-      "sourceMonth": "2026-11"
+      "platform": "wechat",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-03T04:47:36.005Z",
+      "error": "HTTP 503"
     }
   ],
   "snapshots": [
