@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T04:47:57.770Z",
+  "generatedAt": "2026-12-04T03:56:12.619Z",
   "defaultMonth": "2026-12",
   "monthlySourceStates": [
     {
       "platform": "douyin",
-      "status": "failed",
-      "lastAttemptAt": "2026-12-03T04:47:36.025Z",
-      "error": "HTTP 503"
+      "status": "ok",
+      "lastAttemptAt": "2026-12-04T03:56:10.925Z",
+      "sourceMonth": "2026-11"
     },
     {
       "platform": "wechat",
-      "status": "failed",
-      "lastAttemptAt": "2026-12-03T04:47:36.005Z",
-      "error": "HTTP 503"
+      "status": "ok",
+      "lastAttemptAt": "2026-12-04T03:56:10.892Z",
+      "sourceMonth": "2026-11"
     }
   ],
   "reports": [
@@ -24,18 +24,18 @@
         "start": "2027-01",
         "end": "2027-03"
       },
-      "generatedAt": "2026-12-03T04:47:57.770Z",
+      "generatedAt": "2026-12-04T03:56:12.619Z",
       "basis": "month_to_date_observations",
       "isCurrentMonth": true,
-      "observedDays": 3,
+      "observedDays": 4,
       "firstDate": "2026-12-01",
-      "lastDate": "2026-12-03",
-      "latestCapture": "2026-12-03T04:47:14.217Z",
+      "lastDate": "2026-12-04",
+      "latestCapture": "2026-12-04T03:56:01.182Z",
       "boardCount": 4,
       "sourceCount": 2,
-      "rankingTitleCount": 65,
-      "sampleCount": 5,
-      "unclassifiedTitleCount": 60,
+      "rankingTitleCount": 74,
+      "sampleCount": 6,
+      "unclassifiedTitleCount": 68,
       "excludedPromotional": 2,
       "groups": [
         {
@@ -52,7 +52,7 @@
           "next": "保留文化符号，继续简化背景和主体之间的竞争。",
           "previewStyle": "oriental",
           "count": 2,
-          "share": 40,
+          "share": 33,
           "images": [
             {
               "id": "zaohua-xianfu-scene",
@@ -90,7 +90,7 @@
           "next": "让高强度反馈保持清楚边界，避免同时遮住角色与目标。",
           "previewStyle": "cartoon",
           "count": 2,
-          "share": 40,
+          "share": 33,
           "images": [
             {
               "id": "xiang-jiangshi-kaipao-scene",
@@ -128,7 +128,7 @@
           "next": "先保证路线和角色可读，再增加雾、符号与局部光影。",
           "previewStyle": "folk",
           "count": 1,
-          "share": 20,
+          "share": 17,
           "images": [
             {
               "id": "zhenxieren-scene",
@@ -142,20 +142,49 @@
           "sampleIds": [
             "zhenxieren"
           ]
+        },
+        {
+          "id": "color-wuxia",
+          "name": "彩色国风武侠",
+          "order": 4,
+          "color": "#D78893",
+          "palette": [
+            "#8D4D5E",
+            "#D8BE8D",
+            "#849B8A"
+          ],
+          "visual": "横向人物队列、传统服饰与彩色斩击，在建筑场景中组织战斗。",
+          "next": "用攻击方向和轮廓突出招式，保留队列和动作的阅读空间。",
+          "previewStyle": "oriental",
+          "count": 1,
+          "share": 17,
+          "images": [
+            {
+              "id": "wuxia-damingxing-scene",
+              "url": "assets/games/wuxia-damingxing/display/wuxia-damingxing-scene-reading.jpg",
+              "title": "武侠大明星：宫殿场景中的实战，双方角色、敌群、地面及战斗UI完整可见。",
+              "sourceUrl": "https://www.taptap.cn/app/544484",
+              "gameId": "wuxia-damingxing",
+              "gameName": "武侠大明星"
+            }
+          ],
+          "sampleIds": [
+            "wuxia-damingxing"
+          ]
         }
       ],
       "features": {
-        "easternSymbols": 3,
-        "combatFeedback": 5,
+        "easternSymbols": 4,
+        "combatFeedback": 6,
         "darkAtmosphere": 1
       },
-      "summary": "已核验画面中，清爽轻国风占2/5；东方符号呈现多种表达路径。这反映本库样本结构，不代表全市场份额。",
+      "summary": "已核验画面中，清爽轻国风占2/6；东方符号呈现多种表达路径。这反映本库样本结构，不代表全市场份额。",
       "outlook": [
         {
           "id": "light-oriental",
           "previewStyle": "oriental",
           "title": "轻国风继续细分",
-          "evidence": "5份实录样本中，3份带有东方题材符号；其中2份采用轻量卡通表达。",
+          "evidence": "6份实录样本中，4份带有东方题材符号；其中2份采用轻量卡通表达。",
           "logic": "同一题材已有不同场景和角色表达，差异化可以落在配色、留白和文化符号上。",
           "prediction": "下一阶段优先观察：更清爽的国风场景、容易辨认的角色和局部高光技能。",
           "risk": "样本选择偏向已有国风档案；尚不能证明全市场占比或增长。",
@@ -166,7 +195,7 @@
           "id": "readable-feedback",
           "previewStyle": "cartoon",
           "title": "技能更醒目，画面更易读",
-          "evidence": "5份实录样本可见范围能量、斩击、弹道或光环；这说明反馈层次是共同的表现重点。",
+          "evidence": "6份实录样本可见范围能量、斩击、弹道或光环；这说明反馈层次是共同的表现重点。",
           "logic": "小屏幕需要同时交代攻击方向、作用范围和角色位置，亮暗分层比单纯增加粒子更容易读懂。",
           "prediction": "下一阶段可关注：明确的技能轮廓、有限的强调色，以及更干净的主体周边。",
           "risk": "画面观察不能证明这种处理会提高点击率或留存。",
@@ -191,42 +220,42 @@
           "boardId": "douyin-hot",
           "url": "https://www.momorank.com/douyin/rankings/popular",
           "limit": 10,
-          "observedAt": "2026-12-03T04:47:14.162Z"
+          "observedAt": "2026-12-04T03:56:00.666Z"
         },
         {
           "sourceId": "momorank",
           "boardId": "douyin-bestselling",
           "url": "https://www.momorank.com/douyin/rankings/bestseller",
           "limit": 10,
-          "observedAt": "2026-12-03T04:47:14.217Z"
+          "observedAt": "2026-12-04T03:56:01.182Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "wechat-bestselling",
           "url": "https://rank.gravity-engine.com/wechat/day/",
           "limit": 20,
-          "observedAt": "2026-12-02T04:42:32.436Z"
+          "observedAt": "2026-12-04T03:56:00.662Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "wechat-mostplayed",
           "url": "https://rank.gravity-engine.com/wechat/day/",
           "limit": 20,
-          "observedAt": "2026-12-02T04:42:32.436Z"
+          "observedAt": "2026-12-04T03:56:00.662Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "douyin-bestselling",
           "url": "https://rank.gravity-engine.com/douyin/day/",
           "limit": 20,
-          "observedAt": "2026-12-02T04:42:32.379Z"
+          "observedAt": "2026-12-04T03:56:00.414Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "douyin-hot",
           "url": "https://rank.gravity-engine.com/douyin/day/",
           "limit": 20,
-          "observedAt": "2026-12-02T04:42:32.379Z"
+          "observedAt": "2026-12-04T03:56:00.414Z"
         }
       ],
       "method": {
@@ -244,13 +273,13 @@
         "start": "2026-12",
         "end": "2027-02"
       },
-      "generatedAt": "2026-12-03T04:47:57.770Z",
+      "generatedAt": "2026-12-04T03:56:12.619Z",
       "basis": "published_monthly_ranking",
       "isCurrentMonth": false,
       "observedDays": null,
       "firstDate": null,
       "lastDate": null,
-      "latestCapture": "2026-12-02T04:42:37.911Z",
+      "latestCapture": "2026-12-04T03:56:12.573Z",
       "boardCount": 4,
       "sourceCount": 1,
       "rankingTitleCount": 59,
@@ -402,28 +431,28 @@
           "boardId": "douyin-bestselling",
           "url": "https://rank.gravity-engine.com/douyin/month/",
           "limit": 20,
-          "observedAt": "2026-12-02T04:42:37.911Z"
+          "observedAt": "2026-12-04T03:56:12.540Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "douyin-hot",
           "url": "https://rank.gravity-engine.com/douyin/month/",
           "limit": 20,
-          "observedAt": "2026-12-02T04:42:37.911Z"
+          "observedAt": "2026-12-04T03:56:12.540Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "wechat-bestselling",
           "url": "https://rank.gravity-engine.com/wechat/month/",
           "limit": 20,
-          "observedAt": "2026-12-02T04:42:37.631Z"
+          "observedAt": "2026-12-04T03:56:12.573Z"
         },
         {
           "sourceId": "gravity",
           "boardId": "wechat-mostplayed",
           "url": "https://rank.gravity-engine.com/wechat/month/",
           "limit": 20,
-          "observedAt": "2026-12-02T04:42:37.631Z"
+          "observedAt": "2026-12-04T03:56:12.573Z"
         }
       ],
       "method": {
@@ -441,7 +470,7 @@
         "start": "2026-11",
         "end": "2027-01"
       },
-      "generatedAt": "2026-12-03T04:47:57.770Z",
+      "generatedAt": "2026-12-04T03:56:12.619Z",
       "basis": "published_monthly_ranking",
       "isCurrentMonth": false,
       "observedDays": null,
