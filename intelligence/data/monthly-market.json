@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T03:35:42.386Z",
+  "updatedAt": "2026-12-09T03:57:25.045Z",
   "states": [
-    {
-      "platform": "wechat",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-08T03:35:40.404Z",
-      "sourceMonth": "2026-11"
-    },
     {
       "platform": "douyin",
       "status": "ok",
-      "lastAttemptAt": "2026-12-08T03:35:40.434Z",
+      "lastAttemptAt": "2026-12-09T03:57:23.515Z",
+      "sourceMonth": "2026-11"
+    },
+    {
+      "platform": "wechat",
+      "status": "ok",
+      "lastAttemptAt": "2026-12-09T03:57:23.483Z",
       "sourceMonth": "2026-11"
     }
   ],
@@ -587,7 +587,7 @@
       "sourceUrl": "https://rank.gravity-engine.com/douyin/month/",
       "sourceMonth": "2026-11",
       "sourceDate": "2026-11-01",
-      "observedAt": "2026-12-08T03:35:42.385Z",
+      "observedAt": "2026-12-09T03:57:24.887Z",
       "coverage": {
         "limit": 20,
         "complete": true,
@@ -727,7 +727,7 @@
       "sourceUrl": "https://rank.gravity-engine.com/douyin/month/",
       "sourceMonth": "2026-11",
       "sourceDate": "2026-11-01",
-      "observedAt": "2026-12-08T03:35:42.385Z",
+      "observedAt": "2026-12-09T03:57:24.887Z",
       "coverage": {
         "limit": 20,
         "complete": true,
@@ -867,7 +867,7 @@
       "sourceUrl": "https://rank.gravity-engine.com/wechat/month/",
       "sourceMonth": "2026-11",
       "sourceDate": "2026-11-01",
-      "observedAt": "2026-12-08T03:35:41.942Z",
+      "observedAt": "2026-12-09T03:57:25.045Z",
       "coverage": {
         "limit": 20,
         "complete": true,
@@ -1007,7 +1007,7 @@
       "sourceUrl": "https://rank.gravity-engine.com/wechat/month/",
       "sourceMonth": "2026-11",
       "sourceDate": "2026-11-01",
-      "observedAt": "2026-12-08T03:35:41.942Z",
+      "observedAt": "2026-12-09T03:57:25.045Z",
       "coverage": {
         "limit": 20,
         "complete": true,
