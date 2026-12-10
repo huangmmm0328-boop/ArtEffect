@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "momorank",
+  "boardId": "douyin-bestselling",
+  "currentDate": "2026-12-10",
+  "previousDate": "2026-12-09",
+  "comparable": true,
+  "reason": null,
+  "currentObservation": "2026-12-10T04:14:16.978Z",
+  "previousObservation": "2026-12-09T03:57:21.001Z",
+  "rows": [
+    {
+      "gameId": "momorank:553",
+      "name": "造化仙府",
+      "rank": 1,
+      "delta": 1,
+      "isNew": false,
+      "consecutiveObservedDays": 5
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 2,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 11
+    },
+    {
+      "gameId": "momorank:496",
+      "name": "灵画师",
+      "rank": 3,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 11
+    },
+    {
+      "gameId": "momorank:577",
+      "name": "镇邪人",
+      "rank": 4,
+      "delta": 3,
+      "isNew": false,
+      "consecutiveObservedDays": 11
+    },
+    {
+      "gameId": "momorank:484",
+      "name": "肥鹅美食街",
+      "rank": 5,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 11
+    },
+    {
+      "gameId": "momorank:50868",
+      "name": "我在古代有座城",
+      "rank": 6,
+      "delta": 3,
+      "isNew": false,
+      "consecutiveObservedDays": 4
+    },
+    {
+      "gameId": "momorank:13239",
+      "name": "甄嬛传：归来",
+      "rank": 7,
+      "delta": 3,
+      "isNew": false,
+      "consecutiveObservedDays": 2
+    },
+    {
+      "gameId": "momorank:476",
+      "name": "浪漫餐厅",
+      "rank": 8,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:491",
+      "name": "向僵尸开炮",
+      "rank": 9,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 11
+    },
+    {
+      "gameId": "momorank:505",
+      "name": "向往的生活",
+      "rank": 10,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    }
+  ]
+}
