@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "momorank",
+  "boardId": "douyin-hot",
+  "currentDate": "2026-12-11",
+  "previousDate": "2026-12-10",
+  "comparable": true,
+  "reason": null,
+  "currentObservation": "2026-12-11T04:07:37.663Z",
+  "previousObservation": "2026-12-10T04:14:16.521Z",
+  "rows": [
+    {
+      "gameId": "momorank:471",
+      "name": "羊了个羊：星球",
+      "rank": 1,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 12
+    },
+    {
+      "gameId": "momorank:472",
+      "name": "抓大鹅",
+      "rank": 2,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 12
+    },
+    {
+      "gameId": "momorank:678",
+      "name": "谁在偷偷搞奇遇",
+      "rank": 3,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:56471",
+      "name": "盒子解谜",
+      "rank": 4,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 5,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 12
+    },
+    {
+      "gameId": "momorank:65877",
+      "name": "俺不是孬种",
+      "rank": 6,
+      "delta": -3,
+      "isNew": false,
+      "consecutiveObservedDays": 2
+    },
+    {
+      "gameId": "momorank:77636",
+      "name": "同学闯个关",
+      "rank": 7,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:1886",
+      "name": "多乐升级",
+      "rank": 8,
+      "delta": -3,
+      "isNew": false,
+      "consecutiveObservedDays": 11
+    },
+    {
+      "gameId": "momorank:72781",
+      "name": "这把有点秀",
+      "rank": 9,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:474",
+      "name": "梦幻消除战",
+      "rank": 10,
+      "delta": -4,
+      "isNew": false,
+      "consecutiveObservedDays": 4
+    }
+  ]
+}

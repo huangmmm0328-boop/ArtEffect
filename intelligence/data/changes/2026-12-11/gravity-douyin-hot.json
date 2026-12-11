@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "gravity",
+  "boardId": "douyin-hot",
+  "currentDate": "2026-12-11",
+  "previousDate": "2026-12-10",
+  "comparable": true,
+  "reason": null,
+  "currentObservation": "2026-12-11T04:07:36.746Z",
+  "previousObservation": "2026-12-10T04:14:16.171Z",
+  "rows": [
+    {
+      "gameId": "gravity:34812511",
+      "name": "羊了个羊：星球",
+      "rank": 1,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34812404",
+      "name": "抓大鹅",
+      "rank": 2,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34963613",
+      "name": "谁在偷偷搞奇遇",
+      "rank": 3,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "gravity:34966885",
+      "name": "盒子解谜",
+      "rank": 4,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "gravity:34822487",
+      "name": "疯狂水世界",
+      "rank": 5,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34967176",
+      "name": "俺不是孬种",
+      "rank": 6,
+      "delta": -3,
+      "isNew": false,
+      "consecutiveObservedDays": 2
+    },
+    {
+      "gameId": "gravity:34963013",
+      "name": "同学闯个关",
+      "rank": 7,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "gravity:34822805",
+      "name": "多乐升级",
+      "rank": 8,
+      "delta": -3,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34967263",
+      "name": "这把有点秀",
+      "rank": 9,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "gravity:34817758",
+      "name": "梦幻消除战",
+      "rank": 10,
+      "delta": -4,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34812506",
+      "name": "浪漫餐厅",
+      "rank": 11,
+      "delta": -3,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34922325",
+      "name": "肥鹅美食街",
+      "rank": 12,
+      "delta": -5,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34952894",
+      "name": "赵云与阿斗",
+      "rank": 13,
+      "delta": -3,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34965588",
+      "name": "甄嬛传：归来",
+      "rank": 14,
+      "delta": -3,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34816102",
+      "name": "指尖快消",
+      "rank": 15,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34816136",
+      "name": "三国杀",
+      "rank": 16,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "gravity:34964499",
+      "name": "梦回甄嬛传",
+      "rank": 17,
+      "delta": -2,
+      "isNew": false,
+      "consecutiveObservedDays": 8
+    },
+    {
+      "gameId": "gravity:34966774",
+      "name": "我在古代有座城",
+      "rank": 18,
+      "delta": -2,
+      "isNew": false,
+      "consecutiveObservedDays": 5
+    },
+    {
+      "gameId": "gravity:34819237",
+      "name": "向往的生活",
+      "rank": 19,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 4
+    },
+    {
+      "gameId": "gravity:34966923",
+      "name": "速通脑洞王",
+      "rank": 20,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    }
+  ]
+}
