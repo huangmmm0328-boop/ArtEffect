@@ -130,6 +130,12 @@
     "changes/2026-12-11/gravity-wechat-bestselling.json",
     "changes/2026-12-11/gravity-wechat-mostplayed.json",
     "changes/2026-12-11/momorank-douyin-bestselling.json",
-    "changes/2026-12-11/momorank-douyin-hot.json"
+    "changes/2026-12-11/momorank-douyin-hot.json",
+    "changes/2026-12-12/gravity-douyin-bestselling.json",
+    "changes/2026-12-12/gravity-douyin-hot.json",
+    "changes/2026-12-12/gravity-wechat-bestselling.json",
+    "changes/2026-12-12/gravity-wechat-mostplayed.json",
+    "changes/2026-12-12/momorank-douyin-bestselling.json",
+    "changes/2026-12-12/momorank-douyin-hot.json"
   ]
 }
