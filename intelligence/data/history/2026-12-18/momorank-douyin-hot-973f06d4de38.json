@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "kind": "ranking_snapshot",
+  "status": "ok",
+  "period": "day",
+  "definitionVersion": "momorank-public-popular-top10-v1",
+  "sourceId": "momorank",
+  "boardId": "douyin-hot",
+  "platform": "douyin",
+  "sourceUrl": "https://www.momorank.com/douyin/rankings/popular",
+  "sourceDate": "2026-12-18",
+  "observedAt": "2026-12-18T08:41:07.291Z",
+  "origin": "direct_public_observation",
+  "verification": {
+    "reviewed": true,
+    "method": "reviewed_public_page_parser",
+    "evidenceUrl": "https://www.momorank.com/douyin/rankings/popular",
+    "parserVersion": 1,
+    "scope": "仅匿名公开页面当前榜位；解析规则与公开页面人工核对，后续采集执行自动校验"
+  },
+  "coverage": {
+    "limit": 10,
+    "complete": true,
+    "description": "免费公开范围 Top 10；不代表完整市场榜单"
+  },
+  "rows": [
+    {
+      "gameId": "momorank:471",
+      "name": "羊了个羊：星球",
+      "rank": 1,
+      "publisher": "北京简游科技有限公司",
+      "category": "消除",
+      "platformAppId": "tta196d72b3ea8917302",
+      "sourceGameId": "471",
+      "sourceUrl": "https://www.momorank.com/douyin/games/471",
+      "iconUrl": "https://p3-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/e6c2aee00b7a4438aceeef8a29d6f6d9~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2737432993&x-signature=PmJvIiYYSVSVeCbo1pmU6f7B1s0%3D"
+    },
+    {
+      "gameId": "momorank:86436",
+      "name": "我不是细狗",
+      "rank": 2,
+      "publisher": null,
+      "category": "合成",
+      "platformAppId": null,
+      "sourceGameId": "86436",
+      "sourceUrl": "https://www.momorank.com/douyin/games/86436",
+      "iconUrl": null
+    },
+    {
+      "gameId": "momorank:472",
+      "name": "抓大鹅",
+      "rank": 3,
+      "publisher": "青岛蓝飞互娱科技股份有限公司",
+      "category": "消除",
+      "platformAppId": "tta682d03f39b2471b07",
+      "sourceGameId": "472",
+      "sourceUrl": "https://www.momorank.com/douyin/games/472",
+      "iconUrl": "https://p6-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/ae1b0819dfce40399bd8d636e9447fa6~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2737432993&x-signature=gS9GqO90pl7TJj3uPgqtxzGeE28%3D"
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 4,
+      "publisher": "广州益玩网络科技有限公司",
+      "category": "模拟经营",
+      "platformAppId": "tt76340089e939a1bf02",
+      "sourceGameId": "479",
+      "sourceUrl": "https://www.momorank.com/douyin/games/479",
+      "iconUrl": "https://p6-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/fc4d223175c84dc9bfc214ef24644080~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2737432993&x-signature=Bocwrcxzniu0jJKO5EDagB0KL3U%3D"
+    },
+    {
+      "gameId": "momorank:67258",
+      "name": "闯了一关",
+      "rank": 5,
+      "publisher": "武汉千勋科技有限公司",
+      "category": "超休闲",
+      "platformAppId": null,
+      "sourceGameId": "67258",
+      "sourceUrl": "https://www.momorank.com/douyin/games/67258",
+      "iconUrl": "https://p9-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/35be958a80704eda8aa34e85c984173a~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2742260705&x-signature=w1fI37gbEgwbugM2bUG3J7vnU4k%3D"
+    },
+    {
+      "gameId": "momorank:41464",
+      "name": "无敌通关高高手",
+      "rank": 6,
+      "publisher": null,
+      "category": "超休闲",
+      "platformAppId": null,
+      "sourceGameId": "41464",
+      "sourceUrl": "https://www.momorank.com/douyin/games/41464",
+      "iconUrl": "https://p6-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/9d02dd1ddd7040a3a5f000bb1b953876~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2740274418&x-signature=vV05h5avjnIM%2BaPTsSRtQ%2FptS4k%3D"
+    },
+    {
+      "gameId": "momorank:86387",
+      "name": "脑洞大大开花",
+      "rank": 7,
+      "publisher": null,
+      "category": "解谜",
+      "platformAppId": null,
+      "sourceGameId": "86387",
+      "sourceUrl": "https://www.momorank.com/douyin/games/86387",
+      "iconUrl": null
+    },
+    {
+      "gameId": "momorank:1886",
+      "name": "多乐升级",
+      "rank": 8,
+      "publisher": "北京蓝色创想网络科技有限责任公司",
+      "category": "扑克牌",
+      "platformAppId": "tt4b0d3db0d43bd50002",
+      "sourceGameId": "1886",
+      "sourceUrl": "https://www.momorank.com/douyin/games/1886",
+      "iconUrl": "https://p9-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/edbadda8ea2b4b8897183d4f7a7a9dee~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2737432993&x-signature=AJB5NsgSYeaLxrKJCehhX28KtOc%3D"
+    },
+    {
+      "gameId": "momorank:506",
+      "name": "音悦节奏球",
+      "rank": 9,
+      "publisher": "厦门真嘟假嘟网络科技有限公司",
+      "category": "节奏",
+      "platformAppId": "ttf01f86a26f1520f507",
+      "sourceGameId": "506",
+      "sourceUrl": "https://www.momorank.com/douyin/games/506",
+      "iconUrl": "https://p3-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/c182c3a37cd343929c974b32f403e30e~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2737432993&x-signature=865HQzVAyKxwct1Yqnv0%2Byqf9jE%3D"
+    },
+    {
+      "gameId": "momorank:13239",
+      "name": "甄嬛传：归来",
+      "rank": 10,
+      "publisher": "深圳市拾光筑梦文化传媒有限公司",
+      "category": "合成",
+      "platformAppId": "ttd2f0a44d4c8b63a102",
+      "sourceGameId": "13239",
+      "sourceUrl": "https://www.momorank.com/douyin/games/13239",
+      "iconUrl": "https://p9-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/5ad1484925ca427686fd32d9d0b99991~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2738308349&x-signature=RGSzqaDcJr6RoM4IQEQbdRGjhuI%3D"
+    }
+  ]
+}
