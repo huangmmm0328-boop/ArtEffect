@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "kind": "ranking_snapshot",
+  "status": "ok",
+  "period": "day",
+  "definitionVersion": "gravity-public-popularity-top20-v1",
+  "sourceId": "gravity",
+  "boardId": "douyin-hot",
+  "platform": "douyin",
+  "sourceUrl": "https://rank.gravity-engine.com/douyin/day/",
+  "sourceDate": "2026-12-26",
+  "observedAt": "2026-12-26T08:57:34.678Z",
+  "origin": "direct_public_observation",
+  "verification": {
+    "reviewed": true,
+    "method": "reviewed_public_page_parser",
+    "evidenceUrl": "https://rank.gravity-engine.com/douyin/day/",
+    "parserVersion": 1,
+    "scope": "仅匿名公开页面当前榜位；解析规则与公开页面人工核对，后续采集执行自动校验"
+  },
+  "coverage": {
+    "limit": 20,
+    "complete": true,
+    "description": "免费公开范围 Top 20；不代表完整市场榜单"
+  },
+  "rows": [
+    {
+      "gameId": "gravity:34812511",
+      "name": "羊了个羊：星球",
+      "rank": 1,
+      "publisher": "北京简游科技有限公司天津分公司",
+      "category": "消除",
+      "platformAppId": "tta196d72b3ea8917302",
+      "sourceGameId": "34812511",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/336c5f7548b7a16829a9ea4e7ec3cf6e",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34970769",
+      "name": "对手追不上",
+      "rank": 2,
+      "publisher": "重庆希鲁鲁克科技有限公司",
+      "category": "1",
+      "platformAppId": "ttda23ac9e4446db3207",
+      "sourceGameId": "34970769",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a4dadc065c98b4d82514d1d59dafdff7",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34970383",
+      "name": "没那么容易",
+      "rank": 3,
+      "publisher": "个人开发者",
+      "category": "1",
+      "platformAppId": "tt0da57b1893defe1107",
+      "sourceGameId": "34970383",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2bc8884667e6db5bd7028a9cae7a74c0",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34812404",
+      "name": "抓大鹅",
+      "rank": 4,
+      "publisher": "青岛蓝飞互娱科技股份有限公司",
+      "category": "消除",
+      "platformAppId": "tta682d03f39b2471b07",
+      "sourceGameId": "34812404",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3ae89e1398b59bb9c3f73261d30f76fe",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34971091",
+      "name": "寻源冲破封锁",
+      "rank": 5,
+      "publisher": "杭州马尔比斯奶糖网络科技有限公司",
+      "category": "1",
+      "platformAppId": "tt584d2ef0c628adb902",
+      "sourceGameId": "34971091",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/972660d0ff22a3999c36a4f578589d8e",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34971089",
+      "name": "火人冲冲冲",
+      "rank": 6,
+      "publisher": "棱晶互娱（深圳）科技有限公司",
+      "category": "1",
+      "platformAppId": "ttdb03adbe440e72d207",
+      "sourceGameId": "34971089",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/1548e2a23b5ebeb0980410f92ec3d041",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34967202",
+      "name": "闯了一关",
+      "rank": 7,
+      "publisher": "武汉千勋科技有限公司",
+      "category": "1",
+      "platformAppId": "ttb8a8ce1526cc2c3f02",
+      "sourceGameId": "34967202",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/19acd14d7179584a56039a52108753b6",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34965134",
+      "name": "神级手速",
+      "rank": 8,
+      "publisher": "重庆苍玄科技有限公司",
+      "category": "1",
+      "platformAppId": "tta3ebd5563d8e3aae07",
+      "sourceGameId": "34965134",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/27113affd9a184ba056998cae7a02691",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34971154",
+      "name": "解压我擅长",
+      "rank": 9,
+      "publisher": "厦门御钦网络科技有限公司",
+      "category": "1",
+      "platformAppId": "tt9552e3ef0b298f1307",
+      "sourceGameId": "34971154",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/ecedfa86080435d79339b142af042865",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34822487",
+      "name": "疯狂水世界",
+      "rank": 10,
+      "publisher": "益世界网络科技有限公司",
+      "category": "模拟经营",
+      "platformAppId": "tt76340089e939a1bf02",
+      "sourceGameId": "34822487",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/780fc43b274cd8df767cc63266bdca04",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34964987",
+      "name": "百变魔方益智",
+      "rank": 11,
+      "publisher": "上海阳笙信息技术服务有限公司",
+      "category": "1",
+      "platformAppId": "tt07d9716498e19fb3",
+      "sourceGameId": "34964987",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f17c79059302b62c4a820f308a82df8d",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34971155",
+      "name": "恐怖捉迷藏躲猫猫",
+      "rank": 12,
+      "publisher": "厦门益点网络科技有限公司",
+      "category": "1",
+      "platformAppId": "ttc1d6b76b5eea54dc02",
+      "sourceGameId": "34971155",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a8d04a8e5201c92b21bed83cec459660",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34822805",
+      "name": "多乐升级",
+      "rank": 13,
+      "publisher": "北京蓝色创想网络科技有限责任公司",
+      "category": "扑克牌",
+      "platformAppId": "tt4b0d3db0d43bd50002",
+      "sourceGameId": "34822805",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/8a652b5801031dd1a143e8bdaa05763e",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34971156",
+      "name": "动物派对",
+      "rank": 14,
+      "publisher": "个人开发者",
+      "category": "1",
+      "platformAppId": "tt1ace6c7385f83f0902",
+      "sourceGameId": "34971156",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/e6218f305dfd1d8cbe7c0d3c5f702696",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34817758",
+      "name": "梦幻消除战",
+      "rank": 15,
+      "publisher": "广州喜势网络科技有限公司",
+      "category": "合成",
+      "platformAppId": "tt8e13f8ae111a218b07",
+      "sourceGameId": "34817758",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d50ebf205f8df45b289170b4fe2b32c7",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34812506",
+      "name": "浪漫餐厅",
+      "rank": 16,
+      "publisher": "北京柠檬曲奇科技有限公司",
+      "category": "合成",
+      "platformAppId": "tt7eb3080ee181ebf007",
+      "sourceGameId": "34812506",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/899151519a546b9ecce38cc5119e174a",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34971098",
+      "name": "富贵计划",
+      "rank": 17,
+      "publisher": "厦门市晨曦光年科技有限公司",
+      "category": "1",
+      "platformAppId": "ttb935cf8827527ce707",
+      "sourceGameId": "34971098",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/6fc18fdaabf4285afd457d258dc28cde",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34965588",
+      "name": "甄嬛传：归来",
+      "rank": 18,
+      "publisher": "深圳市拾光筑梦文化传媒有限公司",
+      "category": "合成",
+      "platformAppId": "ttd2f0a44d4c8b63a102",
+      "sourceGameId": "34965588",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/44a396fee2fd008eb17b384284ebfdb3",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34922325",
+      "name": "肥鹅美食街",
+      "rank": 19,
+      "publisher": "北京豪腾创想科技有限公司",
+      "category": "超休闲",
+      "platformAppId": "ttab7fddc2347af2a002",
+      "sourceGameId": "34922325",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/156e30bfc9c73035e67be87b0406b53f",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    },
+    {
+      "gameId": "gravity:34967198",
+      "name": "滑雪大冒险",
+      "rank": 20,
+      "publisher": "海南简晨科技有限公司",
+      "category": "跑酷",
+      "platformAppId": "tt22f2544fbc8c72ec07",
+      "sourceGameId": "34967198",
+      "iconUrl": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/23996515f63134ea498110981058b7e3",
+      "sourceUrl": "https://rank.gravity-engine.com/douyin/day/"
+    }
+  ]
+}

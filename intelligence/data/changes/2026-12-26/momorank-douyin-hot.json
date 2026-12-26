@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "momorank",
+  "boardId": "douyin-hot",
+  "currentDate": "2026-12-26",
+  "previousDate": "2026-12-25",
+  "comparable": true,
+  "reason": null,
+  "currentObservation": "2026-12-26T08:57:35.058Z",
+  "previousObservation": "2026-12-25T09:24:33.949Z",
+  "rows": [
+    {
+      "gameId": "momorank:471",
+      "name": "羊了个羊：星球",
+      "rank": 1,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 27
+    },
+    {
+      "gameId": "momorank:87738",
+      "name": "对手追不上",
+      "rank": 2,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:79776",
+      "name": "没那么容易",
+      "rank": 3,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:472",
+      "name": "抓大鹅",
+      "rank": 4,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 27
+    },
+    {
+      "gameId": "momorank:94216",
+      "name": "寻源冲破封锁",
+      "rank": 5,
+      "delta": 5,
+      "isNew": false,
+      "consecutiveObservedDays": 2
+    },
+    {
+      "gameId": "momorank:60884",
+      "name": "火人冲冲冲",
+      "rank": 6,
+      "delta": -4,
+      "isNew": false,
+      "consecutiveObservedDays": 2
+    },
+    {
+      "gameId": "momorank:67258",
+      "name": "闯了一关",
+      "rank": 7,
+      "delta": -2,
+      "isNew": false,
+      "consecutiveObservedDays": 9
+    },
+    {
+      "gameId": "momorank:2496",
+      "name": "神级手速",
+      "rank": 8,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:76361",
+      "name": "解压我擅长",
+      "rank": 9,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 10,
+      "delta": -4,
+      "isNew": false,
+      "consecutiveObservedDays": 27
+    }
+  ]
+}
