@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "momorank",
+  "boardId": "douyin-hot",
+  "currentDate": "2026-12-27",
+  "previousDate": "2026-12-26",
+  "comparable": true,
+  "reason": null,
+  "currentObservation": "2026-12-27T09:18:39.665Z",
+  "previousObservation": "2026-12-26T08:57:35.058Z",
+  "rows": [
+    {
+      "gameId": "momorank:84101",
+      "name": "全能高玩",
+      "rank": 1,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:471",
+      "name": "羊了个羊：星球",
+      "rank": 2,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 28
+    },
+    {
+      "gameId": "momorank:472",
+      "name": "抓大鹅",
+      "rank": 3,
+      "delta": 1,
+      "isNew": false,
+      "consecutiveObservedDays": 28
+    },
+    {
+      "gameId": "momorank:93045",
+      "name": "番茄先生",
+      "rank": 4,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:506",
+      "name": "音悦节奏球",
+      "rank": 5,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:97016",
+      "name": "我投篮超准",
+      "rank": 6,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:95734",
+      "name": "人生模拟挑战",
+      "rank": 7,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:67258",
+      "name": "闯了一关",
+      "rank": 8,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 10
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 9,
+      "delta": 1,
+      "isNew": false,
+      "consecutiveObservedDays": 28
+    },
+    {
+      "gameId": "momorank:50098",
+      "name": "脑子一团火",
+      "rank": 10,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    }
+  ]
+}
