@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "momorank",
+  "boardId": "douyin-hot",
+  "currentDate": "2026-12-29",
+  "previousDate": "2026-12-28",
+  "comparable": true,
+  "reason": null,
+  "currentObservation": "2026-12-29T09:55:47.471Z",
+  "previousObservation": "2026-12-28T10:14:33.507Z",
+  "rows": [
+    {
+      "gameId": "momorank:471",
+      "name": "羊了个羊：星球",
+      "rank": 1,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 30
+    },
+    {
+      "gameId": "momorank:99768",
+      "name": "欢乐节奏派对",
+      "rank": 2,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:98905",
+      "name": "别碰到红点",
+      "rank": 3,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:472",
+      "name": "抓大鹅",
+      "rank": 4,
+      "delta": 1,
+      "isNew": false,
+      "consecutiveObservedDays": 30
+    },
+    {
+      "gameId": "momorank:99670",
+      "name": "筑梦小蜗",
+      "rank": 5,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:1126",
+      "name": "美味制作大师",
+      "rank": 6,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:56471",
+      "name": "盒子解谜",
+      "rank": 7,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:67258",
+      "name": "闯了一关",
+      "rank": 8,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 12
+    },
+    {
+      "gameId": "momorank:35183",
+      "name": "解压的代码",
+      "rank": 9,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 10,
+      "delta": 0,
+      "isNew": false,
+      "consecutiveObservedDays": 30
+    }
+  ]
+}
