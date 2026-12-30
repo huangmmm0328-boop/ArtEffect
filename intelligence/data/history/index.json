@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T09:55:51.701Z",
+  "updatedAt": "2026-12-30T09:46:21.129Z",
   "snapshots": [
     {
       "path": "history/2026-11-18/gravity-douyin-bestselling-9c2e7a855e20.json",
@@ -1709,6 +1709,48 @@
       "boardId": "douyin-hot",
       "sourceDate": "2026-12-29",
       "observedAt": "2026-12-29T09:55:48.073Z"
+    },
+    {
+      "path": "history/2026-12-30/momorank-douyin-hot-aa4dbbc30f66.json",
+      "sourceId": "momorank",
+      "boardId": "douyin-hot",
+      "sourceDate": "2026-12-30",
+      "observedAt": "2026-12-30T09:46:16.469Z"
+    },
+    {
+      "path": "history/2026-12-30/momorank-douyin-bestselling-ebd5f2653d01.json",
+      "sourceId": "momorank",
+      "boardId": "douyin-bestselling",
+      "sourceDate": "2026-12-30",
+      "observedAt": "2026-12-30T09:46:16.506Z"
+    },
+    {
+      "path": "history/2026-12-30/gravity-douyin-bestselling-40ea5d407377.json",
+      "sourceId": "gravity",
+      "boardId": "douyin-bestselling",
+      "sourceDate": "2026-12-30",
+      "observedAt": "2026-12-30T09:46:17.287Z"
+    },
+    {
+      "path": "history/2026-12-30/gravity-douyin-hot-88f11827d85c.json",
+      "sourceId": "gravity",
+      "boardId": "douyin-hot",
+      "sourceDate": "2026-12-30",
+      "observedAt": "2026-12-30T09:46:17.287Z"
+    },
+    {
+      "path": "history/2026-12-30/gravity-wechat-bestselling-403bc2492c03.json",
+      "sourceId": "gravity",
+      "boardId": "wechat-bestselling",
+      "sourceDate": "2026-12-30",
+      "observedAt": "2026-12-30T09:46:17.400Z"
+    },
+    {
+      "path": "history/2026-12-30/gravity-wechat-mostplayed-57f16a7071e5.json",
+      "sourceId": "gravity",
+      "boardId": "wechat-mostplayed",
+      "sourceDate": "2026-12-30",
+      "observedAt": "2026-12-30T09:46:17.400Z"
     }
   ]
 }
