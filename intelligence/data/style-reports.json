@@ -1,22 +1,136 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T09:46:53.182Z",
-  "defaultMonth": "2026-12",
+  "generatedAt": "2027-01-01T10:06:48.536Z",
+  "defaultMonth": "2027-01",
   "monthlySourceStates": [
     {
-      "platform": "douyin",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-31T09:46:51.310Z",
-      "sourceMonth": "2026-11"
+      "platform": "wechat",
+      "status": "failed",
+      "lastAttemptAt": "2027-01-01T10:06:46.880Z",
+      "error": "Cannot read properties of undefined (reading 'find')"
     },
     {
-      "platform": "wechat",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-31T09:46:51.278Z",
-      "sourceMonth": "2026-11"
+      "platform": "douyin",
+      "status": "failed",
+      "lastAttemptAt": "2027-01-01T10:06:46.903Z",
+      "error": "Cannot read properties of undefined (reading 'find')"
     }
   ],
   "reports": [
+    {
+      "schemaVersion": 1,
+      "month": "2027-01",
+      "outlookWindow": {
+        "start": "2027-02",
+        "end": "2027-04"
+      },
+      "generatedAt": "2027-01-01T10:06:48.536Z",
+      "basis": "month_to_date_observations",
+      "isCurrentMonth": true,
+      "observedDays": 1,
+      "firstDate": "2027-01-01",
+      "lastDate": "2027-01-01",
+      "latestCapture": "2027-01-01T10:06:44.857Z",
+      "boardCount": 2,
+      "sourceCount": 1,
+      "rankingTitleCount": 19,
+      "sampleCount": 2,
+      "unclassifiedTitleCount": 17,
+      "excludedPromotional": 1,
+      "groups": [
+        {
+          "id": "light-oriental",
+          "name": "清爽轻国风",
+          "order": 1,
+          "color": "#A7C9AF",
+          "palette": [
+            "#B6C9AE",
+            "#6F9C88",
+            "#DBD7BE"
+          ],
+          "visual": "小体型角色、山水与传统建筑，浅色场景给角色和技能留出空间。",
+          "next": "保留文化符号，继续简化背景和主体之间的竞争。",
+          "previewStyle": "oriental",
+          "count": 2,
+          "share": 100,
+          "images": [
+            {
+              "id": "zaohua-xianfu-scene",
+              "url": "assets/games/zaohua-xianfu/display/zaohua-xianfu-scene-reading.jpg",
+              "title": "宗门场景与资源建筑实机画面",
+              "sourceUrl": "https://www.taptap.cn/app/874393",
+              "gameId": "zaohua-xianfu",
+              "gameName": "造化仙府"
+            },
+            {
+              "id": "linghuashi-scene",
+              "url": "assets/games/linghuashi/display/linghuashi-scene-reading.jpg",
+              "title": "实际修仙主场景与装备养成UI",
+              "sourceUrl": "https://www.taptap.cn/app/827480",
+              "gameId": "linghuashi",
+              "gameName": "灵画师"
+            }
+          ],
+          "sampleIds": [
+            "zaohua-xianfu",
+            "linghuashi"
+          ]
+        }
+      ],
+      "features": {
+        "easternSymbols": 2,
+        "combatFeedback": 2,
+        "darkAtmosphere": 0
+      },
+      "summary": "已核验画面中，清爽轻国风占2/2；东方符号呈现多种表达路径。这反映本库样本结构，不代表全市场份额。",
+      "outlook": [
+        {
+          "id": "light-oriental",
+          "previewStyle": "oriental",
+          "title": "轻国风继续细分",
+          "evidence": "2份实录样本中，2份带有东方题材符号；其中2份采用轻量卡通表达。",
+          "logic": "同一题材已有不同场景和角色表达，差异化可以落在配色、留白和文化符号上。",
+          "prediction": "下一阶段优先观察：更清爽的国风场景、容易辨认的角色和局部高光技能。",
+          "risk": "样本选择偏向已有国风档案；尚不能证明全市场占比或增长。",
+          "confidence": "低",
+          "test": "用同一玩法比较不同背景明度与角色轮廓，检验小屏可读性。"
+        },
+        {
+          "id": "readable-feedback",
+          "previewStyle": "cartoon",
+          "title": "技能更醒目，画面更易读",
+          "evidence": "2份实录样本可见范围能量、斩击、弹道或光环；这说明反馈层次是共同的表现重点。",
+          "logic": "小屏幕需要同时交代攻击方向、作用范围和角色位置，亮暗分层比单纯增加粒子更容易读懂。",
+          "prediction": "下一阶段可关注：明确的技能轮廓、有限的强调色，以及更干净的主体周边。",
+          "risk": "画面观察不能证明这种处理会提高点击率或留存。",
+          "confidence": "低",
+          "test": "在相同角色和场景中对比三档特效密度，观察目标辨认是否更快。"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "momorank",
+          "boardId": "douyin-hot",
+          "url": "https://www.momorank.com/douyin/rankings/popular",
+          "limit": 10,
+          "observedAt": "2027-01-01T10:06:44.138Z"
+        },
+        {
+          "sourceId": "momorank",
+          "boardId": "douyin-bestselling",
+          "url": "https://www.momorank.com/douyin/rankings/bestseller",
+          "limit": 10,
+          "observedAt": "2027-01-01T10:06:44.857Z"
+        }
+      ],
+      "method": {
+        "unit": "每款已归档游戏只计1份样本，不按截图张数、重复上榜或来源数量加权。",
+        "scope": "同名视觉参考；商店版与小游戏版的画面一致性尚未确认。",
+        "bias": "现有档案是人工选取的视觉案例，并非随机或完整的市场抽样。",
+        "unclassified": "没有核验实录的榜单名称保持未分类；不按名称猜测美术风格，宣传海报不进入实录统计。",
+        "automation": "榜单与统计每日更新；视觉标签基于已核验画面人工标注，新游戏需补充画面后才能进入风格统计。"
+      }
+    },
     {
       "schemaVersion": 1,
       "month": "2026-12",
@@ -24,9 +138,9 @@
         "start": "2027-01",
         "end": "2027-03"
       },
-      "generatedAt": "2026-12-31T09:46:53.182Z",
+      "generatedAt": "2027-01-01T10:06:48.536Z",
       "basis": "month_to_date_observations",
-      "isCurrentMonth": true,
+      "isCurrentMonth": false,
       "observedDays": 31,
       "firstDate": "2026-12-01",
       "lastDate": "2026-12-31",
@@ -274,7 +388,7 @@
         "start": "2026-12",
         "end": "2027-02"
       },
-      "generatedAt": "2026-12-31T09:46:53.182Z",
+      "generatedAt": "2027-01-01T10:06:48.536Z",
       "basis": "published_monthly_ranking",
       "isCurrentMonth": false,
       "observedDays": null,
@@ -471,7 +585,7 @@
         "start": "2026-11",
         "end": "2027-01"
       },
-      "generatedAt": "2026-12-31T09:46:53.182Z",
+      "generatedAt": "2027-01-01T10:06:48.536Z",
       "basis": "published_monthly_ranking",
       "isCurrentMonth": false,
       "observedDays": null,

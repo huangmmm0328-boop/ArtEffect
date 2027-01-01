@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:46:53.126Z",
+  "updatedAt": "2027-01-01T10:06:48.495Z",
   "states": [
     {
-      "platform": "douyin",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-31T09:46:51.310Z",
-      "sourceMonth": "2026-11"
+      "platform": "wechat",
+      "status": "failed",
+      "lastAttemptAt": "2027-01-01T10:06:46.880Z",
+      "error": "Cannot read properties of undefined (reading 'find')"
     },
     {
-      "platform": "wechat",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-31T09:46:51.278Z",
-      "sourceMonth": "2026-11"
+      "platform": "douyin",
+      "status": "failed",
+      "lastAttemptAt": "2027-01-01T10:06:46.903Z",
+      "error": "Cannot read properties of undefined (reading 'find')"
     }
   ],
   "snapshots": [
