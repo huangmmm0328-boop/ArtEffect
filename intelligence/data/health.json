@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T10:06:46.581Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T09:30:38.884Z",
+  "date": "2027-01-02",
   "mode": "live_public_collection",
   "runner": {
     "kind": "github_actions",
-    "runId": "53123307395"
+    "runId": "53278655547"
   },
-  "snapshotCount": 258,
+  "snapshotCount": 260,
   "sources": [
     {
       "sourceId": "youchai",
       "status": "undated",
-      "lastAttemptAt": "2027-01-01T10:06:42.788Z",
-      "lastSuccessAt": "2027-01-01T10:06:44.855Z",
+      "lastAttemptAt": "2027-01-02T09:30:34.515Z",
+      "lastSuccessAt": "2027-01-02T09:30:36.413Z",
       "error": "已接入公开榜位；来源未披露统计日期，不纳入日趋势。",
       "boards": [
         {
@@ -21,7 +21,7 @@
           "status": "ok",
           "sourceDate": null,
           "rowCount": 28,
-          "observedAt": "2027-01-01T10:06:44.855Z",
+          "observedAt": "2027-01-02T09:30:36.413Z",
           "url": "https://quickminigame.com/rank/bestSelling"
         }
       ]
@@ -29,18 +29,18 @@
     {
       "sourceId": "gravity",
       "status": "failed",
-      "lastAttemptAt": "2027-01-01T10:06:42.786Z",
+      "lastAttemptAt": "2027-01-02T09:30:34.512Z",
       "lastSuccessAt": "2026-12-31T09:46:47.705Z",
-      "error": "https://rank.gravity-engine.com/douyin/day/：Cannot read properties of undefined (reading 'find')；https://rank.gravity-engine.com/wechat/day/：Cannot read properties of undefined (reading 'find')",
+      "error": "https://rank.gravity-engine.com/wechat/day/：Cannot read properties of undefined (reading 'find')；https://rank.gravity-engine.com/douyin/day/：Cannot read properties of undefined (reading 'find')",
       "boards": [
         {
           "status": "failed",
-          "url": "https://rank.gravity-engine.com/douyin/day/",
+          "url": "https://rank.gravity-engine.com/wechat/day/",
           "error": "Cannot read properties of undefined (reading 'find')"
         },
         {
           "status": "failed",
-          "url": "https://rank.gravity-engine.com/wechat/day/",
+          "url": "https://rank.gravity-engine.com/douyin/day/",
           "error": "Cannot read properties of undefined (reading 'find')"
         }
       ]
@@ -48,25 +48,25 @@
     {
       "sourceId": "momorank",
       "status": "ok",
-      "lastAttemptAt": "2027-01-01T10:06:42.787Z",
-      "lastSuccessAt": "2027-01-01T10:06:44.857Z",
+      "lastAttemptAt": "2027-01-02T09:30:34.514Z",
+      "lastSuccessAt": "2027-01-02T09:30:35.462Z",
       "error": "已接入 2 类当前公开榜单；历史由本站逐日累计。",
       "boards": [
         {
-          "boardId": "douyin-hot",
-          "status": "ok",
-          "sourceDate": "2027-01-01",
-          "rowCount": 10,
-          "observedAt": "2027-01-01T10:06:44.138Z",
-          "url": "https://www.momorank.com/douyin/rankings/popular"
-        },
-        {
           "boardId": "douyin-bestselling",
           "status": "ok",
-          "sourceDate": "2027-01-01",
+          "sourceDate": "2027-01-02",
           "rowCount": 10,
-          "observedAt": "2027-01-01T10:06:44.857Z",
+          "observedAt": "2027-01-02T09:30:35.430Z",
           "url": "https://www.momorank.com/douyin/rankings/bestseller"
+        },
+        {
+          "boardId": "douyin-hot",
+          "status": "ok",
+          "sourceDate": "2027-01-02",
+          "rowCount": 10,
+          "observedAt": "2027-01-02T09:30:35.462Z",
+          "url": "https://www.momorank.com/douyin/rankings/popular"
         }
       ]
     },
@@ -97,8 +97,8 @@
     {
       "sourceId": "questmobile",
       "status": "ok",
-      "lastAttemptAt": "2027-01-01T10:06:44.859Z",
-      "lastSuccessAt": "2027-01-01T10:06:46.580Z",
+      "lastAttemptAt": "2027-01-02T09:30:36.415Z",
+      "lastSuccessAt": "2027-01-02T09:30:38.884Z",
       "error": "免费行业报告已核验；统计范围与周期见用户研究页。",
       "boards": []
     }

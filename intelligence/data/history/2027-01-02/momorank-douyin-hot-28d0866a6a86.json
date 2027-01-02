@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "kind": "ranking_snapshot",
+  "status": "ok",
+  "period": "day",
+  "definitionVersion": "momorank-public-popular-top10-v1",
+  "sourceId": "momorank",
+  "boardId": "douyin-hot",
+  "platform": "douyin",
+  "sourceUrl": "https://www.momorank.com/douyin/rankings/popular",
+  "sourceDate": "2027-01-02",
+  "observedAt": "2027-01-02T09:30:35.462Z",
+  "origin": "direct_public_observation",
+  "verification": {
+    "reviewed": true,
+    "method": "reviewed_public_page_parser",
+    "evidenceUrl": "https://www.momorank.com/douyin/rankings/popular",
+    "parserVersion": 1,
+    "scope": "仅匿名公开页面当前榜位；解析规则与公开页面人工核对，后续采集执行自动校验"
+  },
+  "coverage": {
+    "limit": 10,
+    "complete": true,
+    "description": "免费公开范围 Top 10；不代表完整市场榜单"
+  },
+  "rows": [
+    {
+      "gameId": "momorank:105645",
+      "name": "捕鲲达人",
+      "rank": 1,
+      "publisher": null,
+      "category": "超休闲",
+      "platformAppId": null,
+      "sourceGameId": "105645",
+      "sourceUrl": "https://www.momorank.com/douyin/games/105645",
+      "iconUrl": "https://p6-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/163da136550341c9988fabec12334f26~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2744941476&x-signature=vrwyIvMJF1CytL7KUycs39kwGsM%3D"
+    },
+    {
+      "gameId": "momorank:471",
+      "name": "羊了个羊：星球",
+      "rank": 2,
+      "publisher": "北京简游科技有限公司",
+      "category": "消除",
+      "platformAppId": "tta196d72b3ea8917302",
+      "sourceGameId": "471",
+      "sourceUrl": "https://www.momorank.com/douyin/games/471",
+      "iconUrl": "https://p3-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/e6c2aee00b7a4438aceeef8a29d6f6d9~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2737432993&x-signature=PmJvIiYYSVSVeCbo1pmU6f7B1s0%3D"
+    },
+    {
+      "gameId": "momorank:105404",
+      "name": "不服试试",
+      "rank": 3,
+      "publisher": null,
+      "category": "解谜",
+      "platformAppId": null,
+      "sourceGameId": "105404",
+      "sourceUrl": "https://www.momorank.com/douyin/games/105404",
+      "iconUrl": "https://p6-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/ee4017a31a1a4d7e9d448ac5d002bcc8~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2744941478&x-signature=xXcvRTWLqXEX207nn1MorbkPxFI%3D"
+    },
+    {
+      "gameId": "momorank:105560",
+      "name": "我有两把刷子",
+      "rank": 4,
+      "publisher": null,
+      "category": "消除",
+      "platformAppId": null,
+      "sourceGameId": "105560",
+      "sourceUrl": "https://www.momorank.com/douyin/games/105560",
+      "iconUrl": "https://p3-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/2e4c16faa9964b1f99c99c8566aeb58c~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2744941476&x-signature=qb2sLrMZFY0%2BbFHtAXS5j3meoGs%3D"
+    },
+    {
+      "gameId": "momorank:102234",
+      "name": "像素城市搭建",
+      "rank": 5,
+      "publisher": null,
+      "category": "模拟器",
+      "platformAppId": null,
+      "sourceGameId": "102234",
+      "sourceUrl": "https://www.momorank.com/douyin/games/102234",
+      "iconUrl": "https://p9-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/6df6725c90f94ee1a1d969a358f7ba26~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2744766311&x-signature=YTunuir5zDcQEx6fVjCS%2BZF%2FF%2BA%3D"
+    },
+    {
+      "gameId": "momorank:37122",
+      "name": "实力玩家",
+      "rank": 6,
+      "publisher": "重庆苍玄科技有限公司",
+      "category": "超休闲",
+      "platformAppId": null,
+      "sourceGameId": "37122",
+      "sourceUrl": "https://www.momorank.com/douyin/games/37122",
+      "iconUrl": "https://p3-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/e7dd5cdaddc947a7a8755ccdf0f8f9d4~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2739927911&x-signature=phXO%2Bmy6gRWt%2FHr1vudFJdgHMn4%3D"
+    },
+    {
+      "gameId": "momorank:472",
+      "name": "抓大鹅",
+      "rank": 7,
+      "publisher": "青岛蓝飞互娱科技股份有限公司",
+      "category": "消除",
+      "platformAppId": "tta682d03f39b2471b07",
+      "sourceGameId": "472",
+      "sourceUrl": "https://www.momorank.com/douyin/games/472",
+      "iconUrl": "https://p6-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/ae1b0819dfce40399bd8d636e9447fa6~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2737432993&x-signature=gS9GqO90pl7TJj3uPgqtxzGeE28%3D"
+    },
+    {
+      "gameId": "momorank:95764",
+      "name": "闯关小斗士",
+      "rank": 8,
+      "publisher": null,
+      "category": "超休闲",
+      "platformAppId": null,
+      "sourceGameId": "95764",
+      "sourceUrl": "https://www.momorank.com/douyin/games/95764",
+      "iconUrl": "https://p3-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/008dd3c5a2f64670b81879c0849f2b2a~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2744334309&x-signature=7cAFdmdecH4reQFfY21mZdIyvV0%3D"
+    },
+    {
+      "gameId": "momorank:105557",
+      "name": "打破常规奇遇大闯关",
+      "rank": 9,
+      "publisher": null,
+      "category": "超休闲",
+      "platformAppId": null,
+      "sourceGameId": "105557",
+      "sourceUrl": "https://www.momorank.com/douyin/games/105557",
+      "iconUrl": "https://p3-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/8fa6907a1997467db56827962a9a97ff~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2744941476&x-signature=ugS93tHdyn54YcmGlFRtMVQJHxM%3D"
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 10,
+      "publisher": "广州益玩网络科技有限公司",
+      "category": "模拟经营",
+      "platformAppId": "tt76340089e939a1bf02",
+      "sourceGameId": "479",
+      "sourceUrl": "https://www.momorank.com/douyin/games/479",
+      "iconUrl": "https://p6-mgsdk-sign.byteimg.com/tos-cn-i-ke512zj2cu/fc4d223175c84dc9bfc214ef24644080~tplv-ke512zj2cu-144x144.jpeg?lk3s=79909cc4&x-expires=2737432993&x-signature=Bocwrcxzniu0jJKO5EDagB0KL3U%3D"
+    }
+  ]
+}

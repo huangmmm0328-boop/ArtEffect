@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T10:06:46.580Z",
+  "updatedAt": "2027-01-02T09:30:38.884Z",
   "snapshots": [
     {
       "path": "history/2026-11-18/gravity-douyin-bestselling-9c2e7a855e20.json",
@@ -1807,6 +1807,20 @@
       "boardId": "douyin-bestselling",
       "sourceDate": "2027-01-01",
       "observedAt": "2027-01-01T10:06:44.857Z"
+    },
+    {
+      "path": "history/2027-01-02/momorank-douyin-bestselling-584f11da1a96.json",
+      "sourceId": "momorank",
+      "boardId": "douyin-bestselling",
+      "sourceDate": "2027-01-02",
+      "observedAt": "2027-01-02T09:30:35.430Z"
+    },
+    {
+      "path": "history/2027-01-02/momorank-douyin-hot-28d0866a6a86.json",
+      "sourceId": "momorank",
+      "boardId": "douyin-hot",
+      "sourceDate": "2027-01-02",
+      "observedAt": "2027-01-02T09:30:35.462Z"
     }
   ]
 }

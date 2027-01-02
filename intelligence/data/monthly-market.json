@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T10:06:48.495Z",
+  "updatedAt": "2027-01-02T09:30:40.198Z",
   "states": [
     {
       "platform": "wechat",
       "status": "failed",
-      "lastAttemptAt": "2027-01-01T10:06:46.880Z",
+      "lastAttemptAt": "2027-01-02T09:30:38.978Z",
       "error": "Cannot read properties of undefined (reading 'find')"
     },
     {
       "platform": "douyin",
       "status": "failed",
-      "lastAttemptAt": "2027-01-01T10:06:46.903Z",
+      "lastAttemptAt": "2027-01-02T09:30:39.003Z",
       "error": "Cannot read properties of undefined (reading 'find')"
     }
   ],

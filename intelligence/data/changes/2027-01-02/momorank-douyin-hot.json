@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "rank_change_record",
+  "sourceId": "momorank",
+  "boardId": "douyin-hot",
+  "currentDate": "2027-01-02",
+  "previousDate": "2027-01-01",
+  "comparable": true,
+  "reason": null,
+  "currentObservation": "2027-01-02T09:30:35.462Z",
+  "previousObservation": "2027-01-01T10:06:44.138Z",
+  "rows": [
+    {
+      "gameId": "momorank:105645",
+      "name": "捕鲲达人",
+      "rank": 1,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:471",
+      "name": "羊了个羊：星球",
+      "rank": 2,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 34
+    },
+    {
+      "gameId": "momorank:105404",
+      "name": "不服试试",
+      "rank": 3,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:105560",
+      "name": "我有两把刷子",
+      "rank": 4,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:102234",
+      "name": "像素城市搭建",
+      "rank": 5,
+      "delta": 2,
+      "isNew": false,
+      "consecutiveObservedDays": 2
+    },
+    {
+      "gameId": "momorank:37122",
+      "name": "实力玩家",
+      "rank": 6,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:472",
+      "name": "抓大鹅",
+      "rank": 7,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 34
+    },
+    {
+      "gameId": "momorank:95764",
+      "name": "闯关小斗士",
+      "rank": 8,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:105557",
+      "name": "打破常规奇遇大闯关",
+      "rank": 9,
+      "delta": null,
+      "isNew": true,
+      "consecutiveObservedDays": 1
+    },
+    {
+      "gameId": "momorank:479",
+      "name": "疯狂水世界",
+      "rank": 10,
+      "delta": -1,
+      "isNew": false,
+      "consecutiveObservedDays": 34
+    }
+  ]
+}

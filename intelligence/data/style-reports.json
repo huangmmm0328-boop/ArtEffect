@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T10:06:48.536Z",
+  "generatedAt": "2027-01-02T09:30:40.242Z",
   "defaultMonth": "2027-01",
   "monthlySourceStates": [
     {
       "platform": "wechat",
       "status": "failed",
-      "lastAttemptAt": "2027-01-01T10:06:46.880Z",
+      "lastAttemptAt": "2027-01-02T09:30:38.978Z",
       "error": "Cannot read properties of undefined (reading 'find')"
     },
     {
       "platform": "douyin",
       "status": "failed",
-      "lastAttemptAt": "2027-01-01T10:06:46.903Z",
+      "lastAttemptAt": "2027-01-02T09:30:39.003Z",
       "error": "Cannot read properties of undefined (reading 'find')"
     }
   ],
@@ -24,19 +24,19 @@
         "start": "2027-02",
         "end": "2027-04"
       },
-      "generatedAt": "2027-01-01T10:06:48.536Z",
+      "generatedAt": "2027-01-02T09:30:40.242Z",
       "basis": "month_to_date_observations",
       "isCurrentMonth": true,
-      "observedDays": 1,
+      "observedDays": 2,
       "firstDate": "2027-01-01",
-      "lastDate": "2027-01-01",
-      "latestCapture": "2027-01-01T10:06:44.857Z",
+      "lastDate": "2027-01-02",
+      "latestCapture": "2027-01-02T09:30:35.462Z",
       "boardCount": 2,
       "sourceCount": 1,
-      "rankingTitleCount": 19,
-      "sampleCount": 2,
-      "unclassifiedTitleCount": 17,
-      "excludedPromotional": 1,
+      "rankingTitleCount": 27,
+      "sampleCount": 3,
+      "unclassifiedTitleCount": 24,
+      "excludedPromotional": 2,
       "groups": [
         {
           "id": "light-oriental",
@@ -52,7 +52,7 @@
           "next": "保留文化符号，继续简化背景和主体之间的竞争。",
           "previewStyle": "oriental",
           "count": 2,
-          "share": 100,
+          "share": 67,
           "images": [
             {
               "id": "zaohua-xianfu-scene",
@@ -75,20 +75,49 @@
             "zaohua-xianfu",
             "linghuashi"
           ]
+        },
+        {
+          "id": "bright-cartoon",
+          "name": "明快卡通 · 强反馈",
+          "order": 2,
+          "color": "#79D9E5",
+          "palette": [
+            "#7FAAB1",
+            "#FAAA5A",
+            "#69D5EA"
+          ],
+          "visual": "角色与敌群轮廓直接，弹道和亮色技能承担战斗重心。",
+          "next": "让高强度反馈保持清楚边界，避免同时遮住角色与目标。",
+          "previewStyle": "cartoon",
+          "count": 1,
+          "share": 33,
+          "images": [
+            {
+              "id": "xiang-jiangshi-kaipao-scene",
+              "url": "assets/games/xiang-jiangshi-kaipao/display/xiang-jiangshi-kaipao-scene-reading.jpg",
+              "title": "向僵尸开炮：80关战斗场景，包含防线、敌群及机甲能量表现。",
+              "sourceUrl": "https://www.taptap.cn/app/583688",
+              "gameId": "xiang-jiangshi-kaipao",
+              "gameName": "向僵尸开炮"
+            }
+          ],
+          "sampleIds": [
+            "xiang-jiangshi-kaipao"
+          ]
         }
       ],
       "features": {
         "easternSymbols": 2,
-        "combatFeedback": 2,
+        "combatFeedback": 3,
         "darkAtmosphere": 0
       },
-      "summary": "已核验画面中，清爽轻国风占2/2；东方符号呈现多种表达路径。这反映本库样本结构，不代表全市场份额。",
+      "summary": "已核验画面中，清爽轻国风占2/3；东方符号呈现多种表达路径。这反映本库样本结构，不代表全市场份额。",
       "outlook": [
         {
           "id": "light-oriental",
           "previewStyle": "oriental",
           "title": "轻国风继续细分",
-          "evidence": "2份实录样本中，2份带有东方题材符号；其中2份采用轻量卡通表达。",
+          "evidence": "3份实录样本中，2份带有东方题材符号；其中2份采用轻量卡通表达。",
           "logic": "同一题材已有不同场景和角色表达，差异化可以落在配色、留白和文化符号上。",
           "prediction": "下一阶段优先观察：更清爽的国风场景、容易辨认的角色和局部高光技能。",
           "risk": "样本选择偏向已有国风档案；尚不能证明全市场占比或增长。",
@@ -99,7 +128,7 @@
           "id": "readable-feedback",
           "previewStyle": "cartoon",
           "title": "技能更醒目，画面更易读",
-          "evidence": "2份实录样本可见范围能量、斩击、弹道或光环；这说明反馈层次是共同的表现重点。",
+          "evidence": "3份实录样本可见范围能量、斩击、弹道或光环；这说明反馈层次是共同的表现重点。",
           "logic": "小屏幕需要同时交代攻击方向、作用范围和角色位置，亮暗分层比单纯增加粒子更容易读懂。",
           "prediction": "下一阶段可关注：明确的技能轮廓、有限的强调色，以及更干净的主体周边。",
           "risk": "画面观察不能证明这种处理会提高点击率或留存。",
@@ -113,14 +142,14 @@
           "boardId": "douyin-hot",
           "url": "https://www.momorank.com/douyin/rankings/popular",
           "limit": 10,
-          "observedAt": "2027-01-01T10:06:44.138Z"
+          "observedAt": "2027-01-02T09:30:35.462Z"
         },
         {
           "sourceId": "momorank",
           "boardId": "douyin-bestselling",
           "url": "https://www.momorank.com/douyin/rankings/bestseller",
           "limit": 10,
-          "observedAt": "2027-01-01T10:06:44.857Z"
+          "observedAt": "2027-01-02T09:30:35.430Z"
         }
       ],
       "method": {
@@ -138,7 +167,7 @@
         "start": "2027-01",
         "end": "2027-03"
       },
-      "generatedAt": "2027-01-01T10:06:48.536Z",
+      "generatedAt": "2027-01-02T09:30:40.242Z",
       "basis": "month_to_date_observations",
       "isCurrentMonth": false,
       "observedDays": 31,
@@ -388,7 +417,7 @@
         "start": "2026-12",
         "end": "2027-02"
       },
-      "generatedAt": "2027-01-01T10:06:48.536Z",
+      "generatedAt": "2027-01-02T09:30:40.242Z",
       "basis": "published_monthly_ranking",
       "isCurrentMonth": false,
       "observedDays": null,
@@ -585,7 +614,7 @@
         "start": "2026-11",
         "end": "2027-01"
       },
-      "generatedAt": "2027-01-01T10:06:48.536Z",
+      "generatedAt": "2027-01-02T09:30:40.242Z",
       "basis": "published_monthly_ranking",
       "isCurrentMonth": false,
       "observedDays": null,
